@@ -30,7 +30,7 @@ GL027,GL027_Manampita.csv,Manampita,galle,Galle,niyagama,Niyagama,maraggoda,Mara
 GL028,GL028_Nakiyadeniya.csv,Nakiyadeniya,galle,Galle,yakkalamulla,Yakkalamulla,nakiyadeniya,Nakiyadeniya,6.134581,80.338219,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 GL029,GL029_Nelligoda.csv,Nelligoda,galle,Galle,karandeniya,Karandeniya,kaluwalagoda,Kaluwalagoda,6.314118,80.110853,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 GL030,GL030_Opathha.csv,Opathha,galle,Galle,thawalama,Thawalama,opatha_south,Opatha South,6.266825,80.413549,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-GM031,GM031_Bopagama.csv,Bopagama,gampaha,Gampaha,attanagalla,Attanagalla,bopagama_east,Bopagama East,7.073607,80.156885,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+GM031,GM031_Bopagama.csv,Bopagama,gampaha,Gampaha,attanagalla,Attanagalla,bopagama_east,Bopagama East,7.073607,80.156885,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 GM032,GM032_Danovita.csv,Danovita,gampaha,Gampaha,mirigama,Mirigama,bothale_iahalagama,Bothale Iahalagama,7.242013,80.163406,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 GM033,GM033_Pasyala.csv,Pasyala,gampaha,Gampaha,mirigama,Mirigama,pasyala_east,Pasyala East,7.165356,80.121847,2026-11-27T01:48:16Z,2026-11-19 10:30:00
 HT034,HT034_Mulgirigala.csv,Mulgirigala,hambantota,Hambantota,weeraketiya,Weeraketiya,mulgirigala_east,Mulgirigala East,6.1298,80.7491,2026-11-27T01:48:16Z,2026-10-04 10:15:00
@@ -101,17 +101,17 @@ L10,L10_Wathurawila.csv,Wathurawila,galle,Galle,elpitiya,Elpitiya,wathuruvila,Wa
 L11,L11_Godamuna.csv,Godamuna,galle,Galle,niyagama,Niyagama,godamuna_north,Godamuna North,6.334517,80.265916,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L12,L12_Lankagama.csv,Lankagama,galle,Galle,neluwa,Neluwa,lankagama,Lankagama,6.3714,80.455,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L13,L13_Meegahakiwula.csv,Meegahakiwula,badulla,Badulla,meegahakivula,Meegahakivula,komarika,Komarika,7.1272,81.0768,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-L14,L14_Kendagolla.csv,Kendagolla,badulla,Badulla,badulla,Badulla,kendagolla,Kendagolla,6.9928,81.1089,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+L14,L14_Kendagolla.csv,Kendagolla,badulla,Badulla,badulla,Badulla,kendagolla,Kendagolla,6.9928,81.1089,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 L15,L15_Bogahakumbura.csv,Bogahakumbura,badulla,Badulla,welimada,Welimada,bibiligamuwa,Bibiligamuwa,6.8625,80.8733,2026-11-27T01:48:16Z,2026-10-09 10:00:00
 L16,L16_Medawela.csv,Medawela,badulla,Badulla,uva-paranagama,Uva-Paranagama,medawela,Medawela,6.933,80.8656,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L17,L17_Mirahawaththa.csv,Mirahawaththa,badulla,Badulla,welimada,Welimada,welikadagama,Welikadagama,6.8606,80.9468,2026-11-27T01:48:16Z,2026-11-29 22:00:00
 L18,L18_Sapugolla.csv,Sapugolla,badulla,Badulla,uva-paranagama,Uva-Paranagama,sapugolla,Sapugolla,6.9531,80.9009,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L19,L19_Malwaththa.csv,Malwaththa,badulla,Badulla,bandarawela,Bandarawela,icelab_watta,Icelab Watta,6.8642,80.9861,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-L20,L20_Karandagolla.csv,Karandagolla,badulla,Badulla,ella,Ella,karandagolla,Karandagolla,6.8112,81.0893,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-L21,L21_Ranwanguhawa.csv,Ranwanguhawa,badulla,Badulla,haldummulla,Haldummulla,ranwanguhawa,Ranwanguhawa,6.734,80.918,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+L20,L20_Karandagolla.csv,Karandagolla,badulla,Badulla,ella,Ella,karandagolla,Karandagolla,6.8112,81.0893,2026-11-27T01:48:16Z,2026-11-29 22:30:00
+L21,L21_Ranwanguhawa.csv,Ranwanguhawa,badulla,Badulla,haldummulla,Haldummulla,ranwanguhawa,Ranwanguhawa,6.734,80.918,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 L22,L22_Norwood.csv,Norwood,nuwara_eliya,Nuwara Eliya,norwood,Norwood,norwood,Norwood,6.8367,80.6054,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L23,L23_Hanguranketha.csv,Hanguranketha,nuwara_eliya,Nuwara Eliya,hanguranketha,Hanguranketha,pallemaluwa,Pallemaluwa,7.1804,80.7712,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-L24,L24_St._Leonard.csv,St. Leonard,nuwara_eliya,Nuwara Eliya,walapane,Walapane,st._leonard,St. Leonard,7.0006,80.8619,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+L24,L24_St._Leonard.csv,St. Leonard,nuwara_eliya,Nuwara Eliya,walapane,Walapane,st._leonard,St. Leonard,7.0006,80.8619,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 L25,L25_Holbrook.csv,Holbrook,nuwara_eliya,Nuwara Eliya,thalawakale,Thalawakale,nagasena,Nagasena,6.8817,80.6918,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L26,L26_Upcott.csv,Upcott,nuwara_eliya,Nuwara Eliya,norwood,Norwood,alten,Alten,6.7754,80.6248,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L27,L27_Great_Western.csv,Great Western,nuwara_eliya,Nuwara Eliya,thalawakale,Thalawakale,great_western,Great Western,6.9512,80.6819,2026-11-27T01:48:16Z,2026-11-29 22:15:00
@@ -150,12 +150,12 @@ L59,L59_Mahawewa.csv,Mahawewa,nuwara_eliya,Nuwara Eliya,walapane,Walapane,kandeg
 L60,L60_Puswelpitiya.csv,Puswelpitiya,nuwara_eliya,Nuwara Eliya,nildandahinna,Nildandahinna,thibbatugoda_south,Thibbatugoda South,7.0808,80.8835,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L61,L61_Delgoda.csv,Delgoda,ratnapura,Ratnapura,kalawana,Kalawana,delgoda_east,Delgoda East,6.48622,80.4061,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L62,L62_Handunkanda.csv,Handunkanda,ratnapura,Ratnapura,ayagama,Ayagama,paragala,Paragala,6.602745,80.328876,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-L63,L63_Gavaragiriya.csv,Gavaragiriya,ratnapura,Ratnapura,ayagama,Ayagama,gavaragiriya,Gavaragiriya,6.65296,80.2605,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+L63,L63_Gavaragiriya.csv,Gavaragiriya,ratnapura,Ratnapura,ayagama,Ayagama,gavaragiriya,Gavaragiriya,6.65296,80.2605,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 L64,L64_Norogolla.csv,Norogolla,ratnapura,Ratnapura,nivithigala,Nivithigala,noragalla,Noragalla,6.62066,80.4425,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L65,L65_Kiribathgala.csv,Kiribathgala,ratnapura,Ratnapura,nivithigala,Nivithigala,wanniyawatta,Wanniyawatta,6.59733,80.5152,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L66,L66_Pebotuwa.csv,Pebotuwa,ratnapura,Ratnapura,nivithigala,Nivithigala,pebotuwa,Pebotuwa,6.53968,80.4527,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-L67,L67_Mahalanda.csv,Mahalanda,badulla,Badulla,haldummulla,Haldummulla,mahalanda,Mahalanda,6.6327,81.0463,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-L68,L68_Uduwara.csv,Uduwara,badulla,Badulla,hali-ela,Hali-Ela,hapuwalakumbura,Hapuwalakumbura,6.9272,81.041,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+L67,L67_Mahalanda.csv,Mahalanda,badulla,Badulla,haldummulla,Haldummulla,mahalanda,Mahalanda,6.6327,81.0463,2026-11-27T01:48:16Z,2026-11-29 22:30:00
+L68,L68_Uduwara.csv,Uduwara,badulla,Badulla,hali-ela,Hali-Ela,hapuwalakumbura,Hapuwalakumbura,6.9272,81.041,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 L69,L69_Udugama.csv,Udugama,galle,Galle,nagoda,Nagoda,homadola,Homadola,6.2188,80.3628,2026-11-27T01:48:16Z,2026-10-04 10:30:00
 L70,L70_Alawala.csv,Alawala,gampaha,Gampaha,attanagalla,Attanagalla,alawala,Alawala,7.1276,80.1912,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 L71,L71_Pahiyangala.csv,Pahiyangala,kalutara,Kalutara,bulathsinhala,Bulathsinhala,niggaha,Niggaha,6.6468,80.2162,2026-11-27T01:48:16Z,2026-11-29 22:15:00
@@ -224,7 +224,7 @@ M37,M37_Doloswala_Estate.csv,Doloswala Estate,ratnapura,Ratnapura,nivithigala,Ni
 M38,M38_Kalawana_MMV.csv,Kalawana MMV,ratnapura,Ratnapura,kalawana,Kalawana,kalawana_west,Kalawana West,6.5354,80.4013,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 M39,M39_Palawela.csv,Palawela,ratnapura,Ratnapura,elapatha,Elapatha,palawela,Palawela,6.6456,80.3558,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 M40,M40_Samanalagama.csv,Samanalagama,ratnapura,Ratnapura,pelmadulla,Pelmadulla,devalegama,Devalegama,6.6302,80.509,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-M41,M41_Mahanilu_Tea_Estate.csv,Mahanilu Tea Estate,nuwara_eliya,Nuwara Eliya,norwood,Norwood,mahanelu,Mahanelu,6.807023,80.613822,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+M41,M41_Mahanilu_Tea_Estate.csv,Mahanilu Tea Estate,nuwara_eliya,Nuwara Eliya,norwood,Norwood,mahanelu,Mahanelu,6.807023,80.613822,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 M42,M42_Bogawanthalawa_T_Estat.csv,Bogawanthalawa T Estat,nuwara_eliya,Nuwara Eliya,norwood,Norwood,bogawanthalawa_south,Bogawanthalawa South,6.807678,80.661628,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 M43,M43_Brunswick_Tea_Estate.csv,Brunswick Tea Estate,nuwara_eliya,Nuwara Eliya,norwood,Norwood,brunswick,Brunswick,6.818312,80.583359,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 M44,M44_Gauravila_Tea_Estate.csv,Gauravila Tea Estate,nuwara_eliya,Nuwara Eliya,norwood,Norwood,gouravilla,Gouravilla,6.79912,80.614695,2026-11-27T01:48:16Z,2026-11-29 22:15:00
@@ -272,13 +272,13 @@ NE123,NE123_Lindula.csv,Lindula,nuwara_eliya,Nuwara Eliya,thalawakale,Thalawakal
 NE124,NE124_Nallathanniya.csv,Nallathanniya,nuwara_eliya,Nuwara Eliya,norwood,Norwood,seethagangula,Seethagangula,6.823778,80.528778,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 NE125,NE125_Naranthalawa.csv,Naranthalawa,nuwara_eliya,Nuwara Eliya,walapane,Walapane,wewakele,Wewakele,7.133361,80.849528,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 NE126,NE126_Watagoda.csv,Watagoda,nuwara_eliya,Nuwara Eliya,thalawakale,Thalawakale,watagoda,Watagoda,6.972111,80.651528,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-R01,R01_Bandarawela.csv,Bandarawela,badulla,Badulla,bandarawela,Bandarawela,udaperuwa,Udaperuwa,6.8311,81.0043,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+R01,R01_Bandarawela.csv,Bandarawela,badulla,Badulla,bandarawela,Bandarawela,udaperuwa,Udaperuwa,6.8311,81.0043,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 R02,R02_Bogahamaditta.csv,Bogahamaditta,badulla,Badulla,hali-ela,Hali-Ela,bogahamaditta,Bogahamaditta,6.9699,81.0383,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-R03,R03_Haldamulla.csv,Haldamulla,badulla,Badulla,haldummulla,Haldummulla,walhaputhenna,Walhaputhenna,6.7641,80.8691,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+R03,R03_Haldamulla.csv,Haldamulla,badulla,Badulla,haldummulla,Haldummulla,walhaputhenna,Walhaputhenna,6.7641,80.8691,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 R04,R04_Hali_Ela.csv,Hali Ela,badulla,Badulla,hali-ela,Hali-Ela,jangulla,Jangulla,6.9941,81.0122,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 R05,R05_Palgahatanna.csv,Palgahatanna,badulla,Badulla,passara,Passara,udagama,Udagama,6.9567,81.1288,2026-11-27T01:48:16Z,2026-02-10 13:30:00
 R06,R06_Spring_Vally.csv,Spring Vally,badulla,Badulla,hali-ela,Hali-Ela,imbulgoda,Imbulgoda,6.9654,81.0739,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-R07,R07_Uva_Wellassa.csv,Uva Wellassa,badulla,Badulla,badulla,Badulla,glen_alpin,Glen Alpin,6.982,81.0757,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+R07,R07_Uva_Wellassa.csv,Uva Wellassa,badulla,Badulla,badulla,Badulla,glen_alpin,Glen Alpin,6.982,81.0757,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 R08,R08_Wewegama.csv,Wewegama,badulla,Badulla,uva-paranagama,Uva-Paranagama,dimbulana,Dimbulana,7.0094,80.9536,2026-11-27T01:48:16Z,2026-09-18 23:45:00
 R09,R09_Bogawanthalawa.csv,Bogawanthalawa,nuwara_eliya,Nuwara Eliya,norwood,Norwood,kotiyagala,Kotiyagala,6.794,80.6819,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 R10,R10_Daraoya.csv,Daraoya,nuwara_eliya,Nuwara Eliya,hanguranketha,Hanguranketha,daraoya,Daraoya,7.1257,80.7364,2026-11-27T01:48:16Z,2026-11-29 22:15:00
@@ -334,7 +334,7 @@ R59,R59_Dewathura_Pri.csv,Dewathura Pri.,moneragala,Moneragala,badalkumbura,Bada
 R60,R60_Yalkumbura.csv,Yalkumbura,moneragala,Moneragala,bibile,Bibile,ethanawatta,Ethanawatta,7.1135,81.2148,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 R61,R61_Wellawaya.csv,Wellawaya,moneragala,Moneragala,wellawaya,Wellawaya,dimbulamure,Dimbulamure,6.7411,81.0988,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 R62,R62_Eheliyagoda_Town.csv,Eheliyagoda Town,ratnapura,Ratnapura,eheliyagoda,Eheliyagoda,kandangamuwa,Kandangamuwa,6.8526,80.2633,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-R63,R63_Endane.csv,Endane,ratnapura,Ratnapura,kahawatta,Kahawatta,endana,Endana,6.5193,80.5306,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+R63,R63_Endane.csv,Endane,ratnapura,Ratnapura,kahawatta,Kahawatta,endana,Endana,6.5193,80.5306,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 R64,R64_Erathna_MV.csv,Erathna MV,ratnapura,Ratnapura,kuruvita,Kuruvita,erathna,Erathna,6.8342,80.4089,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 R65,R65_Kaltota.csv,Kaltota,ratnapura,Ratnapura,kalthota,Kalthota,thanjanthenna,Thanjanthenna,6.6432,80.8658,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 R66,R66_Namunuthenna.csv,Namunuthenna,ratnapura,Ratnapura,ayagama,Ayagama,dethabada_kanda,Dethabada  Kanda,6.6999,80.26907,2026-11-27T01:48:16Z,2026-11-29 22:15:00
@@ -378,13 +378,13 @@ S04,S04_Udakanda.csv,Udakanda,nuwara_eliya,Nuwara Eliya,hanguranketha,Hanguranke
 S05,S05_Pooliyadda.csv,Pooliyadda,kandy,Kandy,pathahewaheta,Pathahewaheta,pooliyadda,Pooliyadda,7.244475,80.657695,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 S06,S06_Digana.csv,Digana,kandy,Kandy,kundasale,Kundasale,rajawella_north,Rajawella North,7.29618,80.736128,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 S07,S07_Maweekumbura.csv,Maweekumbura,kandy,Kandy,udunuwara,Udunuwara,maveekumbura_south,Maveekumbura South,7.193092,80.537735,2026-11-27T01:48:16Z,2026-11-29 21:00:00
-S08,S08_Kalugaloya.csv,Kalugaloya,kandy,Kandy,udadumbara,Udadumbara,kalugaloya,Kalugaloya,7.384597,80.897076,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+S08,S08_Kalugaloya.csv,Kalugaloya,kandy,Kandy,udadumbara,Udadumbara,kalugaloya,Kalugaloya,7.384597,80.897076,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 S09,S09_Dunkalawaththa.csv,Dunkalawaththa,matale,Matale,matale,Matale,dorakumbura,Dorakumbura,7.5094,80.6287,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 S10,S10_Bandarapola_Tea_Factory.csv,Bandarapola Tea Factory,matale,Matale,rattota,Rattota,kandenuwara_east,Kandenuwara East,7.453075,80.668908,2026-11-27T01:48:16Z,2026-04-18 19:15:00
-S11,S11_Moodugamuwa.csv,Moodugamuwa,kegalle,Kegalle,ruwanwella,Ruwanwella,doranuwa,Doranuwa,7.070288,80.265927,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+S11,S11_Moodugamuwa.csv,Moodugamuwa,kegalle,Kegalle,ruwanwella,Ruwanwella,doranuwa,Doranuwa,7.070288,80.265927,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 S12,S12_Amanawala.csv,Amanawala,kegalle,Kegalle,yatiyanthota,Yatiyanthota,amanawala,Amanawala,7.067339,80.388352,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-S13,S13_Kamburapola.csv,Kamburapola,kegalle,Kegalle,dehiovita,Dehiovita,uduwila,Uduwila,6.985138,80.235333,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-S14,S14_Hapugoda.csv,Hapugoda,ratnapura,Ratnapura,kalawana,Kalawana,hapugoda,Hapugoda,6.419334,80.483076,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+S13,S13_Kamburapola.csv,Kamburapola,kegalle,Kegalle,dehiovita,Dehiovita,uduwila,Uduwila,6.985138,80.235333,2026-11-27T01:48:16Z,2026-11-29 22:30:00
+S14,S14_Hapugoda.csv,Hapugoda,ratnapura,Ratnapura,kalawana,Kalawana,hapugoda,Hapugoda,6.419334,80.483076,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 S15,S15_Botiyathenna.csv,Botiyathenna,ratnapura,Ratnapura,godakawela,Godakawela,rakwana_south,Rakwana South,6.464977,80.595665,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 S16,S16_Hatangala.csv,Hatangala,ratnapura,Ratnapura,weligepola,Weligepola,kottimbulwala,Kottimbulwala,6.550844,80.731982,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 S17,S17_Dehenakanda.csv,Dehenakanda,ratnapura,Ratnapura,ratnapura,Ratnapura,dehenakanda,Dehenakanda,6.730553,80.537129,2026-11-27T01:48:16Z,2026-11-29 22:15:00
@@ -405,7 +405,7 @@ T02,T02_Belihuloya.csv,Belihuloya,ratnapura,Ratnapura,imbulpe,Imbulpe,muththettu
 T03,T03_Haputhale.csv,Haputhale,badulla,Badulla,haputale,Haputale,haputala_town,Haputala Town,6.76819,80.96255,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T04,T04_Teldeniya.csv,Teldeniya,kandy,Kandy,medadumbara,Medadumbara,vilamuna,Vilamuna,7.3085,80.76307,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T05,T05_Poppitiya.csv,Poppitiya,kandy,Kandy,udadumbara,Udadumbara,oyathenna,Oyathenna,7.34925,80.9109,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-T06,T06_Kokmaduwa.csv,Kokmaduwa,matara,Matara,welipitiya,Welipitiya,sahabandu_kokmaduwa,Sahabandu Kokmaduwa,6.02478,80.4235,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+T06,T06_Kokmaduwa.csv,Kokmaduwa,matara,Matara,welipitiya,Welipitiya,sahabandu_kokmaduwa,Sahabandu Kokmaduwa,6.02478,80.4235,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 T07,T07_Wattegama.csv,Wattegama,kandy,Kandy,pathadumbara,Pathadumbara,wattegama_north,Wattegama North,7.3485,80.6839,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T08,T08_Galagedara.csv,Galagedara,kandy,Kandy,thumpane,Thumpane,galagedara_west,Galagedara West,7.3692,80.5196,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T09,T09_Gampola.csv,Gampola,kandy,Kandy,udapalatha,Udapalatha,illawathura,Illawathura,7.1652,80.572,2026-11-27T01:48:16Z,2026-11-29 22:15:00
@@ -426,10 +426,10 @@ T23,T23_Etampitiya.csv,Etampitiya,badulla,Badulla,hali-ela,Hali-Ela,etampitiya,E
 T24,T24_Soranatota.csv,Soranatota,badulla,Badulla,soranathota,Soranathota,kohowila,Kohowila,7.0204,81.0454,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T25,T25_Passara.csv,Passara,badulla,Badulla,passara,Passara,passara_town_east,Passara Town East,6.938,81.158,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T26,T26_Lunugala.csv,Lunugala,badulla,Badulla,lunugala,Lunugala,attanagolla,Attanagolla,7.0418,81.2054,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-T27,T27_Ella.csv,Ella,badulla,Badulla,ella,Ella,ella,Ella,6.8724,81.05039,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+T27,T27_Ella.csv,Ella,badulla,Badulla,ella,Ella,ella,Ella,6.8724,81.05039,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 T28,T28_Kanawarella.csv,Kanawarella,badulla,Badulla,passara,Passara,kanawerella_east,Kanawerella East,6.8941,81.1196,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T29,T29_Diyathalawa.csv,Diyathalawa,badulla,Badulla,haputale,Haputale,diyathalawa,Diyathalawa,6.8074,80.9596,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-T30,T30_Koslanda.csv,Koslanda,badulla,Badulla,haldummulla,Haldummulla,kotabakma,Kotabakma,6.7451,81.0105,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+T30,T30_Koslanda.csv,Koslanda,badulla,Badulla,haldummulla,Haldummulla,kotabakma,Kotabakma,6.7451,81.0105,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 T31,T31_Meetotamulla.csv,Meetotamulla,colombo,Colombo,kolonnawa,Kolonnawa,dahampura,Dahampura,6.9359,79.8891,2026-11-27T01:48:16Z,2025-11-26 11:00:00
 T32,T32_Neboda.csv,Neboda,kalutara,Kalutara,dodangoda,Dodangoda,neboda,Neboda,6.5919,80.0911,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T33,T33_Hendigalla.csv,Hendigalla,kalutara,Kalutara,palindanuwara,Palindanuwara,ingurudaluwa,Ingurudaluwa,6.4643,80.2885,2026-11-27T01:48:16Z,2026-11-29 22:15:00
@@ -438,17 +438,17 @@ T35,T35_Imaduwa.csv,Imaduwa,galle,Galle,imaduwa,Imaduwa,paragoda,Paragoda,6.0363
 T36,T36_Malimboda.csv,Malimboda,matara,Matara,malimbada,Malimbada,akurugoda_north,Akurugoda North,6.0116,80.4879,2026-11-27T01:48:16Z,2026-11-10 15:00:00
 T38,T38_Mawarala.csv,Mawarala,matara,Matara,pasgoda,Pasgoda,gomila,Gomila,6.2021,80.5923,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T39,T39_Diyadawa.csv,Diyadawa,matara,Matara,pasgoda,Pasgoda,batandura_south,Batandura South,6.3208,80.5751,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-T40,T40_Nikapotha.csv,Nikapotha,badulla,Badulla,haldummulla,Haldummulla,nikapotha_east,Nikapotha East,6.7453,80.9737,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+T40,T40_Nikapotha.csv,Nikapotha,badulla,Badulla,haldummulla,Haldummulla,nikapotha_east,Nikapotha East,6.7453,80.9737,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 T41,T41_Dambethenna.csv,Dambethenna,badulla,Badulla,haputale,Haputale,pitarathamale,Pitarathamale,6.7845,80.9965,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T42,T42_Poonagala.csv,Poonagala,badulla,Badulla,haldummulla,Haldummulla,poonagalla,Poonagalla,6.7811,81.0462,2026-11-27T01:48:16Z,2026-06-03 04:00:00
-T43,T43_Liyangahawela.csv,Liyangahawela,badulla,Badulla,bandarawela,Bandarawela,liyangahawela_watta,Liyangahawela Watta,6.8006,81.0363,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+T43,T43_Liyangahawela.csv,Liyangahawela,badulla,Badulla,bandarawela,Bandarawela,liyangahawela_watta,Liyangahawela Watta,6.8006,81.0363,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 T44,T44_Boralanda.csv,Boralanda,badulla,Badulla,welimada,Welimada,rahangala,Rahangala,6.8299,80.8955,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T45,T45_Welimada.csv,Welimada,badulla,Badulla,welimada,Welimada,welimada_town,Welimada Town,6.9077,80.9181,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T46,T46_Rahupola.csv,Rahupola,badulla,Badulla,uva-paranagama,Uva-Paranagama,rahupola,Rahupola,6.9665,80.9452,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T47,T47_Galauda.csv,Galauda,badulla,Badulla,kandaketiya,Kandaketiya,bokanoruwa,Bokanoruwa,7.0401,80.9889,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T48,T48_Kandeketiya.csv,Kandeketiya,badulla,Badulla,kandaketiya,Kandaketiya,kandaketiya,Kandaketiya,7.1726,81.0056,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T49,T49_Madolsima.csv,Madolsima,badulla,Badulla,lunugala,Lunugala,gallulla,Gallulla,7.0499,81.1501,2026-11-27T01:48:16Z,2026-11-29 21:45:00
-T50,T50_Ballaketuwa.csv,Ballaketuwa,badulla,Badulla,ella,Ella,ballaketuwa,Ballaketuwa,6.8597,81.0939,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+T50,T50_Ballaketuwa.csv,Ballaketuwa,badulla,Badulla,ella,Ella,ballaketuwa,Ballaketuwa,6.8597,81.0939,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 T51,T51_Rideemaliyadda.csv,Rideemaliyadda,badulla,Badulla,rideemaliyadda,Rideemaliyadda,rideemaliyadda_north,Rideemaliyadda North,7.2183,81.1207,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T52,T52_Idalgashinna.csv,Idalgashinna,badulla,Badulla,welimada,Welimada,maligathenna,Maligathenna,6.7826,80.8942,2026-11-27T01:48:16Z,2026-04-01 01:30:00
 T53,T53_Dayagama.csv,Dayagama,nuwara_eliya,Nuwara Eliya,thalawakale,Thalawakale,sandrinhem,Sandrinhem,6.8553,80.7488,2026-11-27T01:48:16Z,2026-11-29 22:15:00
@@ -456,7 +456,7 @@ T54,T54_Pattipola.csv,Pattipola,badulla,Badulla,welimada,Welimada,ambewela,Ambew
 T55,T55_Harasbedda.csv,Harasbedda,nuwara_eliya,Nuwara Eliya,walapane,Walapane,mahapathana,Mahapathana,7.0589,80.8796,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T56,T56_Poodalu_Oya.csv,Poodalu Oya,nuwara_eliya,Nuwara Eliya,kothmale,Kothmale,pundaluoya_south,Pundaluoya South,7.0131,80.6678,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T57,T57_Lakshapana.csv,Lakshapana,nuwara_eliya,Nuwara Eliya,ambagamuwa,Ambagamuwa,laxapana,Laxapana,6.9299,80.4901,2026-11-27T01:48:16Z,2026-11-29 22:15:00
-T58,T58_Mandaran_Nuwara.csv,Mandaran Nuwara,nuwara_eliya,Nuwara Eliya,mathurata,Mathurata,mandaramnuwara,Mandaramnuwara,7.0347,80.7831,2026-11-27T01:48:16Z,2026-11-29 22:15:00
+T58,T58_Mandaran_Nuwara.csv,Mandaran Nuwara,nuwara_eliya,Nuwara Eliya,mathurata,Mathurata,mandaramnuwara,Mandaramnuwara,7.0347,80.7831,2026-11-27T01:48:16Z,2026-11-29 22:30:00
 T59,T59_Munwaththa.csv,Munwaththa,nuwara_eliya,Nuwara Eliya,walapane,Walapane,ilukpelessa,Ilukpelessa,7.1225,80.8178,2026-11-27T01:48:16Z,2026-11-29 22:15:00
 T60,T60_Madulla.csv,Madulla,nuwara_eliya,Nuwara Eliya,nildandahinna,Nildandahinna,morahela,Morahela,7.0535,80.9278,2026-11-27T01:48:16Z,
 T61,T61_Westhall.csv,Westhall,kandy,Kandy,pasbage_korale,Pasbage Korale,westhole,Westhole,6.9871,80.5691,2026-11-27T01:48:16Z,2026-11-29 22:15:00
