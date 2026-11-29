@@ -43,7 +43,7 @@ KG071,KG071_Dewalegama.csv,Dewalegama,kegalle,Kegalle,galigamuwa,Galigamuwa,wala
 KG072,KG072_Hathgampala.csv,Hathgampala,kegalle,Kegalle,aranayaka,Aranayaka,hathgampola,Hathgampola,7.175135,80.432909,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 KG073,KG073_Hiriwadunna.csv,Hiriwadunna,kegalle,Kegalle,rambukkana,Rambukkana,yodagama,Yodagama,7.291026,80.386344,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 KG074,KG074_Kinivita.csv,Kinivita,kegalle,Kegalle,warakapola,Warakapola,kivuldeniya,Kivuldeniya,7.161222,80.253389,2026-11-27T01:48:16Z,2026-11-30 04:45:00
-KG075,KG075_Poddenikanda.csv,Poddenikanda,kegalle,Kegalle,deraniyagala,Deraniyagala,poddenikanda,Poddenikanda,6.891156,80.407621,2026-11-27T01:48:16Z,2026-11-30 04:30:00
+KG075,KG075_Poddenikanda.csv,Poddenikanda,kegalle,Kegalle,deraniyagala,Deraniyagala,poddenikanda,Poddenikanda,6.891156,80.407621,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 KG076,KG076_Poonahela.csv,Poonahela,kegalle,Kegalle,bulathkohupitiya,Bulathkohupitiya,wegalla,Wegalla,7.089026,80.311145,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 KG077,KG077_Waharaka.csv,Waharaka,kegalle,Kegalle,ruwanwella,Ruwanwella,daluwalana,Daluwalana,7.07473,80.19962,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 KN035,KN035_Akuruna.csv,Akuruna,kandy,Kandy,akurana,Akurana,bulugohothanna,Bulugohothanna,7.3715,80.6094,2026-11-27T01:48:16Z,2026-11-30 04:45:00
@@ -266,7 +266,7 @@ NE117,NE117_Hapugoda.csv,Hapugoda,nuwara_eliya,Nuwara Eliya,ambagamuwa,Ambagamuw
 NE118,NE118_Kalaganwatta.csv,Kalaganwatta,nuwara_eliya,Nuwara Eliya,nildandahinna,Nildandahinna,ellakumbura,Ellakumbura,7.108121,80.898667,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 NE119,NE119_Kalaweldeniya.csv,Kalaweldeniya,nuwara_eliya,Nuwara Eliya,ambagamuwa,Ambagamuwa,kalaweldeniya,Kalaweldeniya,6.947695,80.497742,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 NE120,NE120_Eskdale.csv,Eskdale,nuwara_eliya,Nuwara Eliya,nuwara_eliya,Nuwara Eliya,kandapola_central,Kandapola Central,7.005712,80.819084,2026-11-27T01:48:16Z,2026-11-30 04:45:00
-NE121,NE121_Kotagepitiya.csv,Kotagepitiya,nuwara_eliya,Nuwara Eliya,kothmale(west),Kothmale (West),kadadora,Kadadora,7.070694,80.604139,2026-11-27T01:48:16Z,2026-11-30 04:30:00
+NE121,NE121_Kotagepitiya.csv,Kotagepitiya,nuwara_eliya,Nuwara Eliya,kothmale(west),Kothmale (West),kadadora,Kadadora,7.070694,80.604139,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 NE122,NE122_Labookele.csv,Labookele,nuwara_eliya,Nuwara Eliya,kothmale,Kothmale,labukele,Labukele,7.024556,80.719972,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 NE123,NE123_Lindula.csv,Lindula,nuwara_eliya,Nuwara Eliya,thalawakale,Thalawakale,nagasena,Nagasena,6.907972,80.679361,2026-11-27T01:48:16Z,2026-11-30 04:45:00
 NE124,NE124_Nallathanniya.csv,Nallathanniya,nuwara_eliya,Nuwara Eliya,norwood,Norwood,seethagangula,Seethagangula,6.823778,80.528778,2026-11-27T01:48:16Z,2026-11-30 04:45:00
