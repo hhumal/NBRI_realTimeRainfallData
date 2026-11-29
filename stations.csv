@@ -150,7 +150,7 @@ L59,L59_Mahawewa.csv,Mahawewa,nuwara_eliya,Nuwara Eliya,walapane,Walapane,kandeg
 L60,L60_Puswelpitiya.csv,Puswelpitiya,nuwara_eliya,Nuwara Eliya,nildandahinna,Nildandahinna,thibbatugoda_south,Thibbatugoda South,7.0808,80.8835,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 L61,L61_Delgoda.csv,Delgoda,ratnapura,Ratnapura,kalawana,Kalawana,delgoda_east,Delgoda East,6.48622,80.4061,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 L62,L62_Handunkanda.csv,Handunkanda,ratnapura,Ratnapura,ayagama,Ayagama,paragala,Paragala,6.602745,80.328876,2026-11-27T01:48:16Z,2026-11-29 20:00:00
-L63,L63_Gavaragiriya.csv,Gavaragiriya,ratnapura,Ratnapura,ayagama,Ayagama,gavaragiriya,Gavaragiriya,6.65296,80.2605,2026-11-27T01:48:16Z,2026-11-29 20:00:00
+L63,L63_Gavaragiriya.csv,Gavaragiriya,ratnapura,Ratnapura,ayagama,Ayagama,gavaragiriya,Gavaragiriya,6.65296,80.2605,2026-11-27T01:48:16Z,2026-11-29 20:15:00
 L64,L64_Norogolla.csv,Norogolla,ratnapura,Ratnapura,nivithigala,Nivithigala,noragalla,Noragalla,6.62066,80.4425,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 L65,L65_Kiribathgala.csv,Kiribathgala,ratnapura,Ratnapura,nivithigala,Nivithigala,wanniyawatta,Wanniyawatta,6.59733,80.5152,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 L66,L66_Pebotuwa.csv,Pebotuwa,ratnapura,Ratnapura,nivithigala,Nivithigala,pebotuwa,Pebotuwa,6.53968,80.4527,2026-11-27T01:48:16Z,2026-11-29 20:00:00
@@ -224,7 +224,7 @@ M37,M37_Doloswala_Estate.csv,Doloswala Estate,ratnapura,Ratnapura,nivithigala,Ni
 M38,M38_Kalawana_MMV.csv,Kalawana MMV,ratnapura,Ratnapura,kalawana,Kalawana,kalawana_west,Kalawana West,6.5354,80.4013,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 M39,M39_Palawela.csv,Palawela,ratnapura,Ratnapura,elapatha,Elapatha,palawela,Palawela,6.6456,80.3558,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 M40,M40_Samanalagama.csv,Samanalagama,ratnapura,Ratnapura,pelmadulla,Pelmadulla,devalegama,Devalegama,6.6302,80.509,2026-11-27T01:48:16Z,2026-11-29 20:00:00
-M41,M41_Mahanilu_Tea_Estate.csv,Mahanilu Tea Estate,nuwara_eliya,Nuwara Eliya,norwood,Norwood,mahanelu,Mahanelu,6.807023,80.613822,2026-11-27T01:48:16Z,2026-11-29 20:00:00
+M41,M41_Mahanilu_Tea_Estate.csv,Mahanilu Tea Estate,nuwara_eliya,Nuwara Eliya,norwood,Norwood,mahanelu,Mahanelu,6.807023,80.613822,2026-11-27T01:48:16Z,2026-11-29 20:15:00
 M42,M42_Bogawanthalawa_T_Estat.csv,Bogawanthalawa T Estat,nuwara_eliya,Nuwara Eliya,norwood,Norwood,bogawanthalawa_south,Bogawanthalawa South,6.807678,80.661628,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 M43,M43_Brunswick_Tea_Estate.csv,Brunswick Tea Estate,nuwara_eliya,Nuwara Eliya,norwood,Norwood,brunswick,Brunswick,6.818312,80.583359,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 M44,M44_Gauravila_Tea_Estate.csv,Gauravila Tea Estate,nuwara_eliya,Nuwara Eliya,norwood,Norwood,gouravilla,Gouravilla,6.79912,80.614695,2026-11-27T01:48:16Z,2026-11-29 20:00:00
@@ -302,7 +302,7 @@ R27,R27_Aranayake.csv,Aranayake,kegalle,Kegalle,aranayaka,Aranayaka,gataberi_kan
 R28,R28_Dedigama.csv,Dedigama,kegalle,Kegalle,warakapola,Warakapola,dedigama,Dedigama,7.2062,80.2625,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 R29,R29_Dehiovita.csv,Dehiovita,kegalle,Kegalle,dehiovita,Dehiovita,panawala,Panawala,6.8926,80.274,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 R30,R30_Noori.csv,Noori,kegalle,Kegalle,deraniyagala,Deraniyagala,basnagala,Basnagala,6.9394,80.4043,2026-11-27T01:48:16Z,2026-11-29 20:00:00
-R31,R31_Gatiyamulla.csv,Gatiyamulla,kegalle,Kegalle,bulathkohupitiya,Bulathkohupitiya,gettiyamulla,Gettiyamulla,7.1373,80.3272,2026-11-27T01:48:16Z,2026-11-29 20:00:00
+R31,R31_Gatiyamulla.csv,Gatiyamulla,kegalle,Kegalle,bulathkohupitiya,Bulathkohupitiya,gettiyamulla,Gettiyamulla,7.1373,80.3272,2026-11-27T01:48:16Z,2026-11-29 20:15:00
 R32,R32_Kegalu_MV.csv,Kegalu MV,kegalle,Kegalle,kegalle,Kegalle,golahela,Golahela,7.2509,80.3496,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 R33,R33_Kitulgala.csv,Kitulgala,kegalle,Kegalle,yatiyanthota,Yatiyanthota,kithulgala_north,Kithulgala North,7.0003,80.4093,2026-11-27T01:48:16Z,2026-11-29 20:00:00
 R34,R34_Ridigama.csv,Ridigama,kurunegala,Kurunegala,rideegama,Rideegama,ranthtikanda,Ranthtikanda,7.48,80.4991,2026-11-27T01:48:16Z,2026-11-29 19:30:00
