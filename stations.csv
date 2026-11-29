@@ -80,7 +80,7 @@ KT047,KT047_Yattapatha.csv,Yattapatha,kalutara,Kalutara,walallavita,Walallavita,
 KT095,KT095_Udawela.csv,Udawela,kalutara,Kalutara,agalawatta,Agalawatta,udawela,Udawela,6.551118,80.141843,2026-11-27T01:48:16Z,2026-11-29 15:15:00
 KT301,KT301_Kesbewa-Test.csv,Kesbewa-Test,colombo,Colombo,kesbewa,Kesbewa,kesbewa_north,Kesbewa North,6.795635,79.933728,2026-11-27T01:48:16Z,2026-11-29 15:15:00
 KU042,KU042_Patragala.csv,Patragala,kurunegala,Kurunegala,kurunegala,Kurunegala,kudumbuwa,Kudumbuwa,7.387976,80.362039,2026-11-27T01:48:16Z,2026-11-29 15:15:00
-KU080,KU080_Ikiriwatta.csv,Ikiriwatta,kurunegala,Kurunegala,rideegama,Rideegama,ikiriwatta,Ikiriwatta,7.428375,80.529146,2026-11-27T01:48:16Z,2026-11-29 15:00:00
+KU080,KU080_Ikiriwatta.csv,Ikiriwatta,kurunegala,Kurunegala,rideegama,Rideegama,ikiriwatta,Ikiriwatta,7.428375,80.529146,2026-11-27T01:48:16Z,2026-11-29 15:15:00
 KU081,KU081_Kumbukgete.csv,Kumbukgete,kurunegala,Kurunegala,ganewatta,Ganewatta,santhanagama,Santhanagama,7.672961,80.418984,2026-11-27T01:48:16Z,2026-11-29 15:15:00
 KU082,KU082_Mallawapitiya.csv,Mallawapitiya,kurunegala,Kurunegala,mallawapitiya,Mallawapitiya,millawa,Millawa,7.4725,80.3916,2026-11-27T01:48:16Z,2026-11-29 15:15:00
 KU083,KU083_Meethanwala.csv,Meethanwala,kurunegala,Kurunegala,mawathagama,Mawathagama,mee/udagama,Mee/Udagama,7.409033,80.430038,2026-11-27T01:48:16Z,2026-11-29 15:15:00
@@ -253,7 +253,7 @@ MT099,MT099_Deiyandara.csv,Deiyandara,matara,Matara,mulatiyana,Mulatiyana,deiyan
 MT100,MT100_Henegama.csv,Henegama,matara,Matara,akuressa,Akuressa,henegama,Henegama,6.05603,80.464753,2026-11-27T01:48:16Z,2026-11-29 15:15:00
 MT101,MT101_Hakmana.csv,Hakmana,matara,Matara,hakmana,Hakmana,wepathaira_south,Wepathaira South,6.0822,80.6525,2026-11-27T01:48:16Z,2026-11-29 15:15:00
 MT102,MT102_Kanaharagama.csv,Kanaharagama,matara,Matara,athuraliya,Athuraliya,kanahalagama,Kanahalagama,6.1113,80.4934,2026-11-27T01:48:16Z,2026-11-29 15:15:00
-MT103,MT103_Kirinda_Puhulwella.csv,Kirinda Puhulwella,matara,Matara,kirinda_puhulwella,Kirinda Puhulwella,kirinda_magin_ihala_south,Kirinda Magin Ihala South,6.0444,80.627,2026-11-27T01:48:16Z,2026-11-29 15:00:00
+MT103,MT103_Kirinda_Puhulwella.csv,Kirinda Puhulwella,matara,Matara,kirinda_puhulwella,Kirinda Puhulwella,kirinda_magin_ihala_south,Kirinda Magin Ihala South,6.0444,80.627,2026-11-27T01:48:16Z,2026-11-29 15:15:00
 MT105,MT105_Mapalana.csv,Mapalana,matara,Matara,kamburupitiya,Kamburupitiya,ullala_east,Ullala East,6.064722,80.583757,2026-11-27T01:48:16Z,2026-11-29 15:15:00
 MT107,MT107_Pitabeddara.csv,Pitabeddara,matara,Matara,pitabeddara,Pitabeddara,pitabaddera,Pitabaddera,6.19885,80.467416,2026-11-27T01:48:16Z,2026-11-29 15:00:00
 MT108,MT108_Pitawalgamuwa.csv,Pitawalgamuwa,matara,Matara,hakmana,Hakmana,denagama_north,Denagama North,6.11775,80.636142,2026-11-27T01:48:16Z,
