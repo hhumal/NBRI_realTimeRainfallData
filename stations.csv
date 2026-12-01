@@ -19,7 +19,7 @@ BD018,BD018_Soragune.csv,Soragune,badulla,Badulla,haldummulla,Haldummulla,soragu
 BD019,BD019_Pitamaruwa.csv,Pitamaruwa,badulla,Badulla,meegahakivula,Meegahakivula,pitamaruwa,Pitamaruwa,7.123889,81.134,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 BD020,BD020_Pussella_Kanda_MV.csv,Pussella Kanda MV,badulla,Badulla,soranathota,Soranathota,pussellakanda,Pussellakanda,7.041306,81.039583,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 BD021,BD021_Rawana_Ella.csv,Rawana Ella,badulla,Badulla,ella,Ella,rawanaella,Rawanaella,6.865,81.051194,2026-11-27T01:48:16Z,2026-12-01 18:45:00
-BD022,BD022_Thaldena.csv,Thaldena,badulla,Badulla,meegahakivula,Meegahakivula,hunuketapitiya,Hunuketapitiya,7.0905,81.048889,2026-11-27T01:48:16Z,2026-12-01 18:30:00
+BD022,BD022_Thaldena.csv,Thaldena,badulla,Badulla,meegahakivula,Meegahakivula,hunuketapitiya,Hunuketapitiya,7.0905,81.048889,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 BD023,BD023_Udukumbalwela.csv,Udukumbalwela,badulla,Badulla,ella,Ella,dowa,Dowa,6.85525,81.0199444,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 BD024,BD024_Walgolla.csv,Walgolla,badulla,Badulla,passara,Passara,welgolla,Welgolla,6.980139,81.145083,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 BD078,BD078_Lucky_Land.csv,Lucky Land,badulla,Badulla,uva-paranagama,Uva-Paranagama,alagolla,Alagolla,6.988805,80.923306,2026-11-27T01:48:16Z,2026-12-01 08:00:00
@@ -243,7 +243,7 @@ ML088,ML088_Hulangamuwa.csv,Hulangamuwa,matale,Matale,matale,Matale,hulangamuwa_
 ML089,ML089_Dombawela.csv,Dombawela,matale,Matale,matale,Matale,parana_dombawela,Parana Dombawela,7.549472,80.616399,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 ML090,ML090_Hapugaspitiya.csv,Hapugaspitiya,matale,Matale,ambanganga_korale,Ambanganga Korale,aluthwela,Aluthwela,7.549363,80.65447,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 ML091,ML091_Madaweragama.csv,Madaweragama,matale,Matale,rattota,Rattota,meda_weragama,Meda Weragama,7.48479,80.652381,2026-11-27T01:48:16Z,2026-12-01 18:45:00
-ML092,ML092_Nikal_Oya.csv,Nikal Oya,matale,Matale,rattota,Rattota,bodhikotuwa,Bodhikotuwa,7.507722,80.695194,2026-11-27T01:48:16Z,2026-12-01 18:30:00
+ML092,ML092_Nikal_Oya.csv,Nikal Oya,matale,Matale,rattota,Rattota,bodhikotuwa,Bodhikotuwa,7.507722,80.695194,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 ML093,ML093_Rattota.csv,Rattota,matale,Matale,rattota,Rattota,rattota,Rattota,7.516331,80.675922,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 ML094,ML094_Udupihilla.csv,Udupihilla,matale,Matale,ukuwela,Ukuwela,udupihilla,Udupihilla,7.4381,80.6099,2026-11-27T01:48:16Z,2026-12-01 18:45:00
 ML096,ML096_Wehigala.csv,Wehigala,matale,Matale,ukuwela,Ukuwela,wehigala,Wehigala,7.407484,80.673246,2026-11-27T01:48:16Z,2026-12-01 18:45:00
