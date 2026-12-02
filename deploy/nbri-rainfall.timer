@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the NBRI rainfall archive every 5 minutes
+
+[Timer]
+OnCalendar=*:2/5
+AccuracySec=1s
+Persistent=true
+Unit=nbri-rainfall.service
+
+[Install]
+WantedBy=timers.target

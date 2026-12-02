@@ -1,0 +1,11 @@
+[Unit]
+Description=NBRI real-time rainfall archive
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/home/ubuntu/nbri-rainfall
+ExecStart=/usr/bin/flock -n /tmp/nbri-rainfall.lock /home/ubuntu/nbri-rainfall/scripts/vps_run.sh
+TimeoutStartSec=300
