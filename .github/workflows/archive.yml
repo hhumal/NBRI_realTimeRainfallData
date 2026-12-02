@@ -2,8 +2,6 @@ name: archive-rainfall
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/30 * * * *" # safety net if cron-job.org stops firing
 
 concurrency:
   group: archive-rainfall

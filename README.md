@@ -94,26 +94,16 @@ readable directory of the same gauges, grouped by district, with links to each d
 
 ## How it runs
 
-- `.github/workflows/archive.yml` fetches, appends, and commits using the repository's
-  own `GITHUB_TOKEN`. It also runs on a GitHub schedule as a safety net.
-- cron-job.org dispatches the workflow every 5 minutes via the GitHub API. The PAT used
-  there is a fine-grained token restricted to this repository with **Actions: Read and
-  write** (plus **Contents: Read**); it cannot push code.
+- A systemd timer on the archive VPS runs `scripts/vps_run.sh` every 5 minutes. It
+  fetches, appends, commits, and pushes with a repository deploy key. Setup and checks
+  are in [deploy/README.md](deploy/README.md).
+- `.github/workflows/archive.yml` remains for manual runs (`workflow_dispatch`) and as a
+  reference implementation; it is not scheduled.
 
-### One-time setup
+### Setup
 
-1. Create a public repository and push this project.
-2. Create a fine-grained PAT for that repository: Actions = Read and write,
-   Contents = Read.
-3. Put the token in `github-fine-grained-token.txt` and the cron-job.org API key in
-   `cron-job.org API key.txt` (both are git-ignored).
-4. Run:
-
-   ```powershell
-   python -I scripts/setup_cronjob.py --owner <owner> --repo <repo>
-   ```
-
-   Use `--list` to inspect jobs and `--job-id <id>` to update one instead of creating.
+See [deploy/README.md](deploy/README.md). The earlier cron-job.org trigger is retired;
+`scripts/setup_cronjob.py` is kept only for reference.
 
 ## Reading the data
 
