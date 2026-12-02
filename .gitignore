@@ -1,8 +1,10 @@
 # local secrets — never commit
 cron-job.org API key.txt
 github-fine-grained-token.txt
+New_VPS/
 
-# scratch
+# scratch and local exports
 .tmp/
+updated_data/
 __pycache__/
 *.pyc
