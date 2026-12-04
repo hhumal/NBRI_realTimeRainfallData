@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Collects every 5 minutes but pushes at most 4 times a day (every 6 hours).
+# Collects every 5 minutes but pushes at most once an hour (24/day).
 # A failed push is retried on the next run regardless of the interval.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-PUSH_INTERVAL="${NBRI_PUSH_INTERVAL:-21600}" # seconds between pushes; 21600 = 4/day
+PUSH_INTERVAL="${NBRI_PUSH_INTERVAL:-3600}" # seconds between pushes; 3600 = hourly
 STATE_FILE="${NBRI_PUSH_STATE:-$HOME/.nbri-rainfall-last-push}"
 
 out="$(python3 -I scripts/archive.py --root .)"
@@ -32,7 +32,7 @@ last="$(cat "$STATE_FILE" 2>/dev/null || echo 0)"
 waiting=$((PUSH_INTERVAL - (now - last)))
 
 if [ "$ahead" -eq 0 ] && [ "$waiting" -gt 0 ]; then
-  echo "holding local changes: next push in $((waiting / 60)) min (4 per day)"
+  echo "holding local changes: next push in $((waiting / 60)) min (hourly)"
   exit 0
 fi
 

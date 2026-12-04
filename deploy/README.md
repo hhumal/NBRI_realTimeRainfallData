@@ -2,8 +2,8 @@
 
 Runs the collector on Ubuntu as the `ubuntu` user, from `/home/ubuntu/nbri-rainfall`,
 every 5 minutes. Data is appended locally on every run; commits and pushes are batched
-to **at most four per day** (`NBRI_PUSH_INTERVAL`, default `21600` seconds) so GitHub
-sees minimal activity. A failed push is retried on the next run. The push requires
+to **at most once an hour** (`NBRI_PUSH_INTERVAL`, default `3600` seconds = 24/day) so
+GitHub sees minimal activity. A failed push is retried on the next run. The push requires
 `origin` to be an SSH remote backed by a deploy key.
 
 The last successful push time is stored in `~/.nbri-rainfall-last-push`; delete it to

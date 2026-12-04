@@ -95,9 +95,9 @@ readable directory of the same gauges, grouped by district, with links to each d
 ## How it runs
 
 - A systemd timer on the archive VPS runs `scripts/vps_run.sh` every 5 minutes. Each run
-  fetches and appends; commits and pushes are batched to **at most four per day** (every
-  six hours) to keep GitHub activity low. A failed push retries on the next run. Setup
-  and checks are in [deploy/README.md](deploy/README.md).
+  fetches and appends; commits and pushes are batched to **once an hour** (at most 24 per
+  day) to keep GitHub activity low. A failed push retries on the next run. Setup and
+  checks are in [deploy/README.md](deploy/README.md).
 - `.github/workflows/archive.yml` remains for manual runs (`workflow_dispatch`) and as a
   reference implementation; it is not scheduled.
 
