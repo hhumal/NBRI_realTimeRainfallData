@@ -1,0 +1,493 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="1090" viewBox="0 0 620 1090" role="img" aria-label="Map of Sri Lanka with rainfall gauge locations">
+<rect width="100%" height="100%" fill="#eaf2f9"/>
+<text x="28" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#2c3e50">Sri Lanka rainfall gauges (481)</text>
+<g fill="#dde6ee" stroke="#7f95a8" stroke-width="1.1" stroke-linejoin="round">
+<path d="M 96.0 93.8 L 79.7 96.6 L 66.9 79.2 L 63.9 71.7 L 67.2 66.6 L 70.8 63.9 L 75.0 64.8 L 81.1 81.1 L 96.0 93.8 Z"/>
+<path d="M 71.4 246.0 L 78.9 265.9 L 57.5 252.3 L 43.3 241.0 L 38.4 231.9 L 67.6 242.1 L 71.4 246.0 Z"/>
+<path d="M 99.4 46.0 L 124.4 47.4 L 151.0 46.7 L 169.7 50.3 L 201.7 90.7 L 288.9 163.2 L 336.3 236.8 L 340.6 252.9 L 347.2 266.8 L 358.6 270.6 L 368.1 277.0 L 415.5 348.1 L 421.0 362.1 L 420.2 377.6 L 423.0 389.1 L 435.4 394.9 L 450.8 397.9 L 460.9 408.6 L 473.8 465.3 L 473.8 483.0 L 477.3 490.6 L 537.0 578.9 L 540.5 589.7 L 539.8 597.7 L 541.5 604.6 L 553.1 620.2 L 571.1 662.3 L 580.3 671.8 L 591.3 708.6 L 592.0 778.9 L 588.0 810.2 L 576.8 848.3 L 563.6 885.5 L 549.3 912.4 L 529.7 935.2 L 462.8 983.6 L 443.6 993.3 L 356.5 1023.6 L 292.3 1052.3 L 232.9 1060.1 L 173.5 1044.2 L 128.8 1006.6 L 105.9 951.1 L 90.2 893.4 L 67.4 829.1 L 49.9 630.7 L 41.6 575.2 L 28.0 504.6 L 29.3 474.0 L 38.9 444.6 L 38.9 509.0 L 47.7 517.0 L 54.3 508.7 L 60.3 442.0 L 65.2 413.8 L 88.8 340.3 L 89.3 327.3 L 85.2 299.6 L 85.5 285.8 L 120.8 234.2 L 129.9 204.2 L 134.7 173.5 L 132.8 140.3 L 126.4 107.6 L 155.0 118.1 L 170.7 129.5 L 186.6 137.2 L 199.6 133.2 L 215.3 133.1 L 204.2 115.3 L 171.0 98.9 L 115.9 88.7 L 98.6 75.7 L 92.0 64.5 L 95.4 51.3 L 99.4 46.0 Z"/>
+</g>
+<g fill="#c0392b" fill-opacity="0.8" stroke="#ffffff" stroke-width="0.5">
+<circle cx="386.1" cy="741.4" r="2.6"><title>BD001 — Arawa (Badulla)</title></circle>
+<circle cx="341.4" cy="846.9" r="2.6"><title>BD002 — Beragala (Badulla)</title></circle>
+<circle cx="400.7" cy="811.9" r="2.6"><title>BD003 — Bibilegama (Badulla)</title></circle>
+<circle cx="388.0" cy="812.9" r="2.6"><title>BD005 — Helapupula (Badulla)</title></circle>
+<circle cx="415.3" cy="783.6" r="2.6"><title>BD006 — Hopton (Badulla)</title></circle>
+<circle cx="376.1" cy="865.0" r="2.6"><title>BD007 — Kolongasthanne (Badulla)</title></circle>
+<circle cx="398.0" cy="808.3" r="2.6"><title>BD008 — Kanawarella MV (Badulla)</title></circle>
+<circle cx="358.7" cy="824.9" r="2.6"><title>BD009 — Wewathanna (Badulla)</title></circle>
+<circle cx="328.8" cy="794.6" r="2.6"><title>BD010 — Medahinna (Badulla)</title></circle>
+<circle cx="403.7" cy="775.0" r="2.6"><title>BD011 — Verellapathana (Badulla)</title></circle>
+<circle cx="342.9" cy="795.9" r="2.6"><title>BD012 — Lunuwaththa (Badulla)</title></circle>
+<circle cx="374.3" cy="850.2" r="2.6"><title>BD013 — Poonagala Tea Estate (Badulla)</title></circle>
+<circle cx="348.9" cy="777.7" r="2.6"><title>BD014 — Maspanna (Badulla)</title></circle>
+<circle cx="359.6" cy="792.8" r="2.6"><title>BD015 — Veragama (Badulla)</title></circle>
+<circle cx="391.1" cy="806.0" r="2.6"><title>BD016 — Springvally (Badulla)</title></circle>
+<circle cx="402.1" cy="764.2" r="2.6"><title>BD017 — Metigahathenna (Badulla)</title></circle>
+<circle cx="336.1" cy="851.4" r="2.6"><title>BD018 — Soragune (Badulla)</title></circle>
+<circle cx="398.8" cy="751.8" r="2.6"><title>BD019 — Pitamaruwa (Badulla)</title></circle>
+<circle cx="374.3" cy="773.5" r="2.6"><title>BD020 — Pussella Kanda MV (Badulla)</title></circle>
+<circle cx="377.3" cy="819.7" r="2.6"><title>BD021 — Rawana Ella (Badulla)</title></circle>
+<circle cx="376.7" cy="760.5" r="2.6"><title>BD022 — Thaldena (Badulla)</title></circle>
+<circle cx="369.2" cy="822.3" r="2.6"><title>BD023 — Udukumbalwela (Badulla)</title></circle>
+<circle cx="401.7" cy="789.5" r="2.6"><title>BD024 — Walgolla (Badulla)</title></circle>
+<circle cx="344.0" cy="787.2" r="2.6"><title>BD078 — Lucky Land (Badulla)</title></circle>
+<circle cx="140.6" cy="797.4" r="2.6"><title>CL025 — Kosgama (Colombo)</title></circle>
+<circle cx="141.2" cy="822.7" r="2.6"><title>CL104 — Waga-Halpe Estate (Colombo)</title></circle>
+<circle cx="180.3" cy="1024.1" r="2.6"><title>GL026 — Akmeemana (Galle)</title></circle>
+<circle cx="172.6" cy="977.7" r="2.6"><title>GL027 — Manampita (Galle)</title></circle>
+<circle cx="191.9" cy="1011.5" r="2.6"><title>GL028 — Nakiyadeniya (Galle)</title></circle>
+<circle cx="132.8" cy="964.3" r="2.6"><title>GL029 — Nelligoda (Galle)</title></circle>
+<circle cx="211.5" cy="976.8" r="2.6"><title>GL030 — Opathha (Galle)</title></circle>
+<circle cx="144.8" cy="765.0" r="2.6"><title>GM031 — Bopagama (Gampaha)</title></circle>
+<circle cx="146.5" cy="720.8" r="2.6"><title>GM032 — Danovita (Gampaha)</title></circle>
+<circle cx="135.7" cy="740.9" r="2.6"><title>GM033 — Pasyala (Gampaha)</title></circle>
+<circle cx="298.7" cy="1012.7" r="2.6"><title>HT034 — Mulgirigala (Hambantota)</title></circle>
+<circle cx="276.9" cy="979.4" r="2.6"><title>HT106 — Katuwana (Hambantota)</title></circle>
+<circle cx="146.7" cy="743.6" r="2.6"><title>KEG/BUK/1024556 — Algama (Kegalle)</title></circle>
+<circle cx="202.0" cy="804.1" r="2.6"><title>KG068 — Anhettigama (Kegalle)</title></circle>
+<circle cx="207.8" cy="758.2" r="2.6"><title>KG069 — Dedugala (Kegalle)</title></circle>
+<circle cx="191.7" cy="802.2" r="2.6"><title>KG070 — Deraniyagala (Kegalle)</title></circle>
+<circle cx="187.1" cy="706.8" r="2.6"><title>KG071 — Dewalegama (Kegalle)</title></circle>
+<circle cx="216.5" cy="738.3" r="2.6"><title>KG072 — Hathgampala (Kegalle)</title></circle>
+<circle cx="204.4" cy="707.9" r="2.6"><title>KG073 — Hiriwadunna (Kegalle)</title></circle>
+<circle cx="169.9" cy="742.0" r="2.6"><title>KG074 — Kinivita (Kegalle)</title></circle>
+<circle cx="210.0" cy="812.9" r="2.6"><title>KG075 — Poddenikanda (Kegalle)</title></circle>
+<circle cx="184.9" cy="760.9" r="2.6"><title>KG076 — Poonahela (Kegalle)</title></circle>
+<circle cx="155.9" cy="764.7" r="2.6"><title>KG077 — Waharaka (Kegalle)</title></circle>
+<circle cx="262.4" cy="686.8" r="2.6"><title>KN035 — Akuruna (Kandy)</title></circle>
+<circle cx="344.4" cy="693.0" r="2.6"><title>KN048 — Gurulupotha (Kandy)</title></circle>
+<circle cx="252.2" cy="696.7" r="2.6"><title>KN049 — Aladeniya (Kandy)</title></circle>
+<circle cx="265.9" cy="747.2" r="2.6"><title>KN050 — Udagama (Kandy)</title></circle>
+<circle cx="277.4" cy="727.0" r="2.6"><title>KN051 — Belwood (Kandy)</title></circle>
+<circle cx="269.5" cy="683.9" r="2.6"><title>KN052 — Deegala (Kandy)</title></circle>
+<circle cx="276.7" cy="704.3" r="2.6"><title>KN053 — Degaldoruwa (Kandy)</title></circle>
+<circle cx="290.9" cy="743.5" r="2.6"><title>KN054 — Pattiyagama (Kandy)</title></circle>
+<circle cx="324.6" cy="718.0" r="2.6"><title>KN055 — Bambarabedda (Kandy)</title></circle>
+<circle cx="293.5" cy="699.5" r="2.6"><title>KN056 — Giddawa (Kandy)</title></circle>
+<circle cx="306.3" cy="677.7" r="2.6"><title>KN057 — Gomare (Kandy)</title></circle>
+<circle cx="272.1" cy="695.3" r="2.6"><title>KN058 — Udathalavinna (Kandy)</title></circle>
+<circle cx="261.2" cy="741.9" r="2.6"><title>KN059 — Kahawatta Hospital (Kandy)</title></circle>
+<circle cx="338.9" cy="703.9" r="2.6"><title>KN060 — Kalunthenna (Kandy)</title></circle>
+<circle cx="317.8" cy="719.7" r="2.6"><title>KN061 — Dunuwila (Kandy)</title></circle>
+<circle cx="299.7" cy="684.2" r="2.6"><title>KN062 — Beddegama (Kandy)</title></circle>
+<circle cx="316.0" cy="714.8" r="2.6"><title>KN063 — Puwakgahadiwela (Kandy)</title></circle>
+<circle cx="350.9" cy="690.3" r="2.6"><title>KN064 — Hasalaka (Kandy)</title></circle>
+<circle cx="261.9" cy="757.2" r="2.6"><title>KN065 — Udapalatha-Pallegama (Kandy)</title></circle>
+<circle cx="301.7" cy="732.5" r="2.6"><title>KN066 — Unuwinna (Kandy)</title></circle>
+<circle cx="141.6" cy="834.2" r="2.6"><title>KT036 — Akarawila (Kalutara)</title></circle>
+<circle cx="101.0" cy="860.2" r="2.6"><title>KT037 — Bandaragama (Kalutara)</title></circle>
+<circle cx="109.5" cy="931.0" r="2.6"><title>KT038 — Dharga Town (Kalutara)</title></circle>
+<circle cx="112.6" cy="880.0" r="2.6"><title>KT039 — Galpatha (Kalutara)</title></circle>
+<circle cx="135.5" cy="870.8" r="2.6"><title>KT040 — Govinna (Kalutara)</title></circle>
+<circle cx="160.6" cy="896.1" r="2.6"><title>KT041 — Ilukpotha (Kalutara)</title></circle>
+<circle cx="126.0" cy="838.7" r="2.6"><title>KT043 — Millewa (Kalutara)</title></circle>
+<circle cx="164.6" cy="886.5" r="2.6"><title>KT044 — Molkawa (Kalutara)</title></circle>
+<circle cx="115.4" cy="871.8" r="2.6"><title>KT045 — Pethigamuwa (Kalutara)</title></circle>
+<circle cx="132.0" cy="882.6" r="2.6"><title>KT046 — Warakagoda (Kalutara)</title></circle>
+<circle cx="180.7" cy="942.6" r="2.6"><title>KT047 — Yattapatha (Kalutara)</title></circle>
+<circle cx="140.9" cy="902.1" r="2.6"><title>KT095 — Udawela (Kalutara)</title></circle>
+<circle cx="86.7" cy="837.9" r="2.6"><title>KT301 — Kesbewa-Test (Colombo)</title></circle>
+<circle cx="198.1" cy="682.5" r="2.6"><title>KU042 — Patragala (Kurunegala)</title></circle>
+<circle cx="241.6" cy="671.9" r="2.6"><title>KU080 — Ikiriwatta (Kurunegala)</title></circle>
+<circle cx="212.9" cy="607.7" r="2.6"><title>KU081 — Kumbukgete (Kurunegala)</title></circle>
+<circle cx="205.8" cy="660.3" r="2.6"><title>KU082 — Mallawapitiya (Kurunegala)</title></circle>
+<circle cx="215.8" cy="676.9" r="2.6"><title>KU083 — Meethanwala (Kurunegala)</title></circle>
+<circle cx="248.4" cy="664.9" r="2.6"><title>KU084 — Mirissala (Kurunegala)</title></circle>
+<circle cx="158.4" cy="670.3" r="2.6"><title>KU085 — Narammala (Kurunegala)</title></circle>
+<circle cx="227.4" cy="627.6" r="2.6"><title>KU086 — Gokarella (Kurunegala)</title></circle>
+<circle cx="237.9" cy="590.4" r="2.6"><title>KU111 — Pansiyagama (Kurunegala)</title></circle>
+<circle cx="150.4" cy="824.4" r="2.6"><title>L01 — Labugama (Colombo)</title></circle>
+<circle cx="161.2" cy="799.4" r="2.6"><title>L02 — Kotahera (Colombo)</title></circle>
+<circle cx="120.2" cy="860.0" r="2.6"><title>L03 — Horana (Kalutara)</title></circle>
+<circle cx="158.6" cy="867.9" r="2.6"><title>L04 — Delmella (Kalutara)</title></circle>
+<circle cx="135.1" cy="911.4" r="2.6"><title>L05 — Matugama (Kalutara)</title></circle>
+<circle cx="188.8" cy="894.6" r="2.6"><title>L06 — Kukule (Ratnapura)</title></circle>
+<circle cx="130.9" cy="940.1" r="2.6"><title>L07 — Halwala (Kalutara)</title></circle>
+<circle cx="290.3" cy="969.8" r="2.6"><title>L08 — Gangulandeniya (Hambantota)</title></circle>
+<circle cx="258.4" cy="950.4" r="2.6"><title>L09 — Viharahena (Matara)</title></circle>
+<circle cx="163.7" cy="986.8" r="2.6"><title>L10 — Wathurawila (Galle)</title></circle>
+<circle cx="173.1" cy="959.0" r="2.6"><title>L11 — Godamuna (Galle)</title></circle>
+<circle cx="222.3" cy="949.3" r="2.6"><title>L12 — Lankagama (Galle)</title></circle>
+<circle cx="384.0" cy="750.9" r="2.6"><title>L13 — Meegahakiwula (Badulla)</title></circle>
+<circle cx="392.3" cy="786.2" r="2.6"><title>L14 — Kendagolla (Badulla)</title></circle>
+<circle cx="331.0" cy="820.4" r="2.6"><title>L15 — Bogahakumbura (Badulla)</title></circle>
+<circle cx="329.0" cy="801.9" r="2.6"><title>L16 — Medawela (Badulla)</title></circle>
+<circle cx="350.2" cy="820.9" r="2.6"><title>L17 — Mirahawaththa (Badulla)</title></circle>
+<circle cx="338.2" cy="796.6" r="2.6"><title>L18 — Sapugolla (Badulla)</title></circle>
+<circle cx="360.4" cy="820.0" r="2.6"><title>L19 — Malwaththa (Badulla)</title></circle>
+<circle cx="387.2" cy="833.9" r="2.6"><title>L20 — Karandagolla (Badulla)</title></circle>
+<circle cx="342.7" cy="854.1" r="2.6"><title>L21 — Ranwanguhawa (Badulla)</title></circle>
+<circle cx="261.4" cy="827.2" r="2.6"><title>L22 — Norwood (Nuwara Eliya)</title></circle>
+<circle cx="304.5" cy="737.0" r="2.6"><title>L23 — Hanguranketha (Nuwara Eliya)</title></circle>
+<circle cx="328.1" cy="784.1" r="2.6"><title>L24 — St. Leonard (Nuwara Eliya)</title></circle>
+<circle cx="283.8" cy="815.4" r="2.6"><title>L25 — Holbrook (Nuwara Eliya)</title></circle>
+<circle cx="266.4" cy="843.3" r="2.6"><title>L26 — Upcott (Nuwara Eliya)</title></circle>
+<circle cx="281.3" cy="797.1" r="2.6"><title>L27 — Great Western (Nuwara Eliya)</title></circle>
+<circle cx="257.8" cy="777.5" r="2.6"><title>L28 — Hunugal Oya (Nuwara Eliya)</title></circle>
+<circle cx="278.6" cy="876.6" r="2.6"><title>L29 — Pettigala (Ratnapura)</title></circle>
+<circle cx="275.0" cy="925.1" r="2.6"><title>L30 — Paalankotte (Ratnapura)</title></circle>
+<circle cx="261.4" cy="880.6" r="2.6"><title>L31 — Metihakwala (Ratnapura)</title></circle>
+<circle cx="225.9" cy="861.2" r="2.6"><title>L32 — Galaboda (Ratnapura)</title></circle>
+<circle cx="218.1" cy="840.2" r="2.6"><title>L33 — Palabaddala (Ratnapura)</title></circle>
+<circle cx="198.6" cy="841.8" r="2.6"><title>L34 — Kuruwita Town (Ratnapura)</title></circle>
+<circle cx="158.8" cy="830.3" r="2.6"><title>L35 — Gettukade (Ratnapura)</title></circle>
+<circle cx="273.9" cy="905.6" r="2.6"><title>L36 — Welangapola (Ratnapura)</title></circle>
+<circle cx="192.1" cy="819.6" r="2.6"><title>L37 — Imbulpitiya (Kegalle)</title></circle>
+<circle cx="198.9" cy="784.6" r="2.6"><title>L38 — Theligama (Kegalle)</title></circle>
+<circle cx="188.7" cy="824.4" r="2.6"><title>L39 — Haming Ford (Kegalle)</title></circle>
+<circle cx="237.2" cy="638.4" r="2.6"><title>L40 — Lihinivehera (Kurunegala)</title></circle>
+<circle cx="255.9" cy="635.9" r="2.6"><title>L41 — Yatawattha (Matale)</title></circle>
+<circle cx="274.3" cy="598.7" r="2.6"><title>L42 — Naula (Matale)</title></circle>
+<circle cx="342.1" cy="642.3" r="2.6"><title>L43 — Hettipola (Matale)</title></circle>
+<circle cx="257.1" cy="663.8" r="2.6"><title>L44 — Owilkanda (Matale)</title></circle>
+<circle cx="281.7" cy="665.4" r="2.6"><title>L45 — Kandenuwara (Matale)</title></circle>
+<circle cx="299.7" cy="693.1" r="2.6"><title>L46 — Dunhinna (Kandy)</title></circle>
+<circle cx="296.9" cy="727.6" r="2.6"><title>L47 — Marassana (Kandy)</title></circle>
+<circle cx="269.1" cy="708.7" r="2.6"><title>L48 — Kandy NTS (Kandy)</title></circle>
+<circle cx="254.2" cy="729.8" r="2.6"><title>L49 — Daskara (Kandy)</title></circle>
+<circle cx="230.3" cy="689.6" r="2.6"><title>L50 — Uduwa (Kandy)</title></circle>
+<circle cx="320.1" cy="754.2" r="2.6"><title>L51 — Munwatta (Nuwara Eliya)</title></circle>
+<circle cx="332.1" cy="759.5" r="2.6"><title>L52 — Watabe (Nuwara Eliya)</title></circle>
+<circle cx="315.4" cy="766.0" r="2.6"><title>L53 — Alakolawewa (Nuwara Eliya)</title></circle>
+<circle cx="325.1" cy="777.9" r="2.6"><title>L54 — Ragala Liddesdate (Nuwara Eliya)</title></circle>
+<circle cx="338.3" cy="771.7" r="2.6"><title>L55 — Kotambe (Nuwara Eliya)</title></circle>
+<circle cx="337.0" cy="782.0" r="2.6"><title>L56 — Sooriyagaha pathana (Nuwara Eliya)</title></circle>
+<circle cx="342.0" cy="778.2" r="2.6"><title>L57 — Kurupanawala (Nuwara Eliya)</title></circle>
+<circle cx="343.7" cy="732.5" r="2.6"><title>L58 — Randenigala (Nuwara Eliya)</title></circle>
+<circle cx="328.4" cy="759.6" r="2.6"><title>L59 — Mahawewa (Nuwara Eliya)</title></circle>
+<circle cx="333.7" cy="763.1" r="2.6"><title>L60 — Puswelpitiya (Nuwara Eliya)</title></circle>
+<circle cx="209.6" cy="919.2" r="2.6"><title>L61 — Delgoda (Ratnapura)</title></circle>
+<circle cx="189.5" cy="888.6" r="2.6"><title>L62 — Handunkanda (Ratnapura)</title></circle>
+<circle cx="171.7" cy="875.4" r="2.6"><title>L63 — Gavaragiriya (Ratnapura)</title></circle>
+<circle cx="219.0" cy="883.9" r="2.6"><title>L64 — Norogolla (Ratnapura)</title></circle>
+<circle cx="237.9" cy="890.0" r="2.6"><title>L65 — Kiribathgala (Ratnapura)</title></circle>
+<circle cx="221.7" cy="905.1" r="2.6"><title>L66 — Pebotuwa (Ratnapura)</title></circle>
+<circle cx="376.0" cy="880.7" r="2.6"><title>L67 — Mahalanda (Badulla)</title></circle>
+<circle cx="374.6" cy="803.4" r="2.6"><title>L68 — Uduwara (Badulla)</title></circle>
+<circle cx="198.3" cy="989.4" r="2.6"><title>L69 — Udugama (Galle)</title></circle>
+<circle cx="153.7" cy="750.8" r="2.6"><title>L70 — Alawala (Gampaha)</title></circle>
+<circle cx="160.2" cy="877.0" r="2.6"><title>L71 — Pahiyangala (Kalutara)</title></circle>
+<circle cx="255.1" cy="713.6" r="2.6"><title>L72 — DO_Kandy (Kandy)</title></circle>
+<circle cx="260.4" cy="722.3" r="2.6"><title>L73 — Hindagala (Kandy)</title></circle>
+<circle cx="269.5" cy="756.3" r="2.6"><title>L74 — Holy Trinity (Kandy)</title></circle>
+<circle cx="323.8" cy="671.8" r="2.6"><title>L75 — Kaikawala (Kandy)</title></circle>
+<circle cx="335.5" cy="698.2" r="2.6"><title>L76 — Kovilmada (Kandy)</title></circle>
+<circle cx="278.1" cy="742.2" r="2.6"><title>L77 — Morahena (Kandy)</title></circle>
+<circle cx="326.6" cy="709.3" r="2.6"><title>L78 — Nugathenna (Kandy)</title></circle>
+<circle cx="333.1" cy="690.3" r="2.6"><title>L79 — Pallewela (Kandy)</title></circle>
+<circle cx="284.0" cy="718.8" r="2.6"><title>L80 — Thalathuoya (Kandy)</title></circle>
+<circle cx="311.0" cy="702.4" r="2.6"><title>L81 — Udispaththuwa (Kandy)</title></circle>
+<circle cx="231.9" cy="720.5" r="2.6"><title>L82 — Anwarama (Kegalle)</title></circle>
+<circle cx="234.0" cy="738.8" r="2.6"><title>L83 — Hemmathagama (Kegalle)</title></circle>
+<circle cx="197.8" cy="738.2" r="2.6"><title>L84 — Morontota (Kegalle)</title></circle>
+<circle cx="185.0" cy="794.8" r="2.6"><title>L85 — Sapumalkanda (Kegalle)</title></circle>
+<circle cx="187.3" cy="771.8" r="2.6"><title>L86 — Wee Oya (Kegalle)</title></circle>
+<circle cx="159.9" cy="695.3" r="2.6"><title>L87 — Maharachchimulla (Kurunegala)</title></circle>
+<circle cx="182.6" cy="695.9" r="2.6"><title>L88 — Polgahawela (Kurunegala)</title></circle>
+<circle cx="298.3" cy="631.7" r="2.6"><title>L89 — Puwakpitiya (Matale)</title></circle>
+<circle cx="231.5" cy="1011.3" r="2.6"><title>L90 — Akuressa (Matara)</title></circle>
+<circle cx="308.6" cy="726.8" r="2.6"><title>L91 — Adhikarigama (Nuwara Eliya)</title></circle>
+<circle cx="304.6" cy="792.7" r="2.6"><title>L92 — DO_Nuwara Eliya (Nuwara Eliya)</title></circle>
+<circle cx="203.0" cy="859.5" r="2.6"><title>L93 — DO_Ratnapura (Ratnapura)</title></circle>
+<circle cx="175.4" cy="841.7" r="2.6"><title>L94 — Ellawala (Ratnapura)</title></circle>
+<circle cx="311.1" cy="941.1" r="2.6"><title>L95 — Maduwanwela (Ratnapura)</title></circle>
+<circle cx="278.7" cy="902.9" r="2.6"><title>L96 — Ranwala (Ratnapura)</title></circle>
+<circle cx="232.9" cy="708.8" r="2.6"><title>M01 — Menikdiwela (Kandy)</title></circle>
+<circle cx="251.7" cy="705.7" r="2.6"><title>M02 — Muruthalawa (Kandy)</title></circle>
+<circle cx="169.5" cy="716.0" r="2.6"><title>M03 — Alawwa (Kegalle)</title></circle>
+<circle cx="153.7" cy="725.0" r="2.6"><title>M04 — Warakapola (Kegalle)</title></circle>
+<circle cx="143.0" cy="688.1" r="2.6"><title>M05 — Dambadeniya (Kurunegala)</title></circle>
+<circle cx="229.5" cy="676.1" r="2.6"><title>M06 — Weuda (Kurunegala)</title></circle>
+<circle cx="312.6" cy="576.5" r="2.6"><title>M07 — Damanayaya (Matale)</title></circle>
+<circle cx="265.2" cy="694.7" r="2.6"><title>M08 — Katugastota (Kandy)</title></circle>
+<circle cx="220.4" cy="785.7" r="2.6"><title>M09 — Kalugala (Nuwara Eliya)</title></circle>
+<circle cx="309.1" cy="803.2" r="2.6"><title>M10 — Meepilimana (Nuwara Eliya)</title></circle>
+<circle cx="276.7" cy="833.3" r="2.6"><title>M11 — NIPM Morar (Nuwara Eliya)</title></circle>
+<circle cx="326.9" cy="781.3" r="2.6"><title>M12 — Ragala (Nuwara Eliya)</title></circle>
+<circle cx="303.3" cy="754.6" r="2.6"><title>M13 — Hewaheta (Nuwara Eliya)</title></circle>
+<circle cx="345.2" cy="753.3" r="2.6"><title>M14 — Theripehe (Nuwara Eliya)</title></circle>
+<circle cx="340.7" cy="784.1" r="2.6"><title>M15 — Udupussellawa (Nuwara Eliya)</title></circle>
+<circle cx="343.7" cy="802.4" r="2.6"><title>M16 — Downside Estate (Badulla)</title></circle>
+<circle cx="366.6" cy="763.4" r="2.6"><title>M17 — Viyaluwa (Badulla)</title></circle>
+<circle cx="169.5" cy="1011.5" r="2.6"><title>M18 — Wanduramba (Galle)</title></circle>
+<circle cx="334.3" cy="715.0" r="2.6"><title>M19 — Madugalla (Kandy)</title></circle>
+<circle cx="269.4" cy="734.1" r="2.6"><title>M20 — Nillambe (Kandy)</title></circle>
+<circle cx="250.9" cy="755.4" r="2.6"><title>M21 — Ulapane (Kandy)</title></circle>
+<circle cx="183.4" cy="724.8" r="2.6"><title>M22 — Boyagama (Kegalle)</title></circle>
+<circle cx="205.2" cy="726.4" r="2.6"><title>M23 — Deewela (Kegalle)</title></circle>
+<circle cx="214.2" cy="753.7" r="2.6"><title>M24 — Dotheloya Estate (Kegalle)</title></circle>
+<circle cx="164.9" cy="747.2" r="2.6"><title>M25 — Galapitamada (Kegalle)</title></circle>
+<circle cx="206.7" cy="689.8" r="2.6"><title>M26 — Kotawella (Kegalle)</title></circle>
+<circle cx="222.9" cy="728.7" r="2.6"><title>M27 — Ussapitiya (Kegalle)</title></circle>
+<circle cx="196.8" cy="749.9" r="2.6"><title>M28 — Yatideriya Estate (Kegalle)</title></circle>
+<circle cx="245.9" cy="652.0" r="2.6"><title>M29 — Delvita (Kurunegala)</title></circle>
+<circle cx="247.8" cy="629.3" r="2.6"><title>M30 — Maduragoda (Kurunegala)</title></circle>
+<circle cx="273.8" cy="632.0" r="2.6"><title>M31 — Ankanda (Matale)</title></circle>
+<circle cx="282.8" cy="669.2" r="2.6"><title>M32 — Hunugalla Estate (Matale)</title></circle>
+<circle cx="261.3" cy="621.8" r="2.6"><title>M33 — Pallepola (Matale)</title></circle>
+<circle cx="244.2" cy="974.6" r="2.6"><title>M34 — Koodaludeniya (Matara)</title></circle>
+<circle cx="436.0" cy="776.2" r="2.6"><title>M35 — Medagama (Moneragala)</title></circle>
+<circle cx="251.6" cy="901.6" r="2.6"><title>M36 — Bungiriya (Ratnapura)</title></circle>
+<circle cx="226.9" cy="899.4" r="2.6"><title>M37 — Doloswala Estate (Ratnapura)</title></circle>
+<circle cx="208.3" cy="906.3" r="2.6"><title>M38 — Kalawana MMV (Ratnapura)</title></circle>
+<circle cx="196.5" cy="877.3" r="2.6"><title>M39 — Palawela (Ratnapura)</title></circle>
+<circle cx="236.3" cy="881.4" r="2.6"><title>M40 — Samanalagama (Ratnapura)</title></circle>
+<circle cx="263.6" cy="835.0" r="2.6"><title>M41 — Mahanilu Tea Estate (Nuwara Eliya)</title></circle>
+<circle cx="276.0" cy="834.8" r="2.6"><title>M42 — Bogawanthalawa T Estat (Nuwara Eliya)</title></circle>
+<circle cx="255.7" cy="832.0" r="2.6"><title>M43 — Brunswick Tea Estate (Nuwara Eliya)</title></circle>
+<circle cx="263.8" cy="837.0" r="2.6"><title>M44 — Gauravila Tea Estate (Nuwara Eliya)</title></circle>
+<circle cx="250.7" cy="815.5" r="2.6"><title>M45 — Lethenty Tea Estate (Nuwara Eliya)</title></circle>
+<circle cx="268.6" cy="841.7" r="2.6"><title>M46 — Minna Tamil Vidayalaya (Nuwara Eliya)</title></circle>
+<circle cx="255.8" cy="837.6" r="2.6"><title>M47 — Mocha Tea Estate (Nuwara Eliya)</title></circle>
+<circle cx="261.5" cy="831.8" r="2.6"><title>M48 — Stockhome Tea Estate (Nuwara Eliya)</title></circle>
+<circle cx="260.1" cy="841.5" r="2.6"><title>M49 — Cleveland Tea Estate (Nuwara Eliya)</title></circle>
+<circle cx="261.8" cy="843.9" r="2.6"><title>M50 — Annadale Division (Nuwara Eliya)</title></circle>
+<circle cx="416.9" cy="805.7" r="2.6"><title>MG004 — Gamewela (Moneragala)</title></circle>
+<circle cx="439.8" cy="737.6" r="2.6"><title>MG112 — Pitakumbura (Moneragala)</title></circle>
+<circle cx="457.4" cy="821.5" r="2.6"><title>MG113 — Maragalakanda (Moneragala)</title></circle>
+<circle cx="285.4" cy="671.0" r="2.6"><title>ML079 — Sembuwatta (Matale)</title></circle>
+<circle cx="285.7" cy="643.9" r="2.6"><title>ML087 — Dankanda (Matale)</title></circle>
+<circle cx="264.5" cy="662.5" r="2.6"><title>ML088 — Hulangamuwa (Matale)</title></circle>
+<circle cx="264.2" cy="640.1" r="2.6"><title>ML089 — Dombawela (Matale)</title></circle>
+<circle cx="274.1" cy="640.1" r="2.6"><title>ML090 — Hapugaspitiya (Matale)</title></circle>
+<circle cx="273.6" cy="657.1" r="2.6"><title>ML091 — Madaweragama (Matale)</title></circle>
+<circle cx="284.7" cy="651.0" r="2.6"><title>ML092 — Nikal Oya (Matale)</title></circle>
+<circle cx="279.7" cy="648.8" r="2.6"><title>ML093 — Rattota (Matale)</title></circle>
+<circle cx="262.6" cy="669.3" r="2.6"><title>ML094 — Udupihilla (Matale)</title></circle>
+<circle cx="279.0" cy="677.3" r="2.6"><title>ML096 — Wehigala (Matale)</title></circle>
+<circle cx="285.0" cy="674.8" r="2.6"><title>ML097 — Pitakanda (Matale)</title></circle>
+<circle cx="224.7" cy="1003.1" r="2.6"><title>MT098 — Deegala (Matara)</title></circle>
+<circle cx="260.9" cy="1006.1" r="2.6"><title>MT099 — Deiyandara (Matara)</title></circle>
+<circle cx="224.8" cy="1032.1" r="2.6"><title>MT100 — Henegama (Matara)</title></circle>
+<circle cx="273.6" cy="1025.2" r="2.6"><title>MT101 — Hakmana (Matara)</title></circle>
+<circle cx="232.3" cy="1017.6" r="2.6"><title>MT102 — Kanaharagama (Matara)</title></circle>
+<circle cx="267.0" cy="1035.1" r="2.6"><title>MT103 — Kirinda Puhulwella (Matara)</title></circle>
+<circle cx="255.8" cy="1029.8" r="2.6"><title>MT105 — Mapalana (Matara)</title></circle>
+<circle cx="225.5" cy="994.6" r="2.6"><title>MT107 — Pitabeddara (Matara)</title></circle>
+<circle cx="269.4" cy="1015.9" r="2.6"><title>MT108 — Pitawalgamuwa (Matara)</title></circle>
+<circle cx="242.3" cy="1036.8" r="2.6"><title>MT109 — Paragala (Matara)</title></circle>
+<circle cx="241.9" cy="1022.7" r="2.6"><title>MT110 — Vilpita (Matara)</title></circle>
+<circle cx="266.9" cy="785.9" r="2.6"><title>NE114 — Beramana (Nuwara Eliya)</title></circle>
+<circle cx="268.5" cy="821.1" r="2.6"><title>NE115 — Fordyce Estate (Nuwara Eliya)</title></circle>
+<circle cx="252.2" cy="769.5" r="2.6"><title>NE116 — Hapugasthalawa (Nuwara Eliya)</title></circle>
+<circle cx="224.9" cy="794.5" r="2.6"><title>NE117 — Hapugoda (Nuwara Eliya)</title></circle>
+<circle cx="337.6" cy="755.9" r="2.6"><title>NE118 — Kalaganwatta (Nuwara Eliya)</title></circle>
+<circle cx="233.4" cy="798.0" r="2.6"><title>NE119 — Kalaweldeniya (Nuwara Eliya)</title></circle>
+<circle cx="316.9" cy="782.8" r="2.6"><title>NE120 — Eskdale (Nuwara Eliya)</title></circle>
+<circle cx="261.1" cy="765.7" r="2.6"><title>NE121 — Kotagepitiya (Nuwara Eliya)</title></circle>
+<circle cx="291.2" cy="777.9" r="2.6"><title>NE122 — Labookele (Nuwara Eliya)</title></circle>
+<circle cx="280.6" cy="808.5" r="2.6"><title>NE123 — Lindula (Nuwara Eliya)</title></circle>
+<circle cx="241.5" cy="830.6" r="2.6"><title>NE124 — Nallathanniya (Nuwara Eliya)</title></circle>
+<circle cx="324.9" cy="749.3" r="2.6"><title>NE125 — Naranthalawa (Nuwara Eliya)</title></circle>
+<circle cx="273.4" cy="791.6" r="2.6"><title>NE126 — Watagoda (Nuwara Eliya)</title></circle>
+<circle cx="365.1" cy="828.6" r="2.6"><title>R01 — Bandarawela (Badulla)</title></circle>
+<circle cx="373.9" cy="792.2" r="2.6"><title>R02 — Bogahamaditta (Badulla)</title></circle>
+<circle cx="329.9" cy="846.2" r="2.6"><title>R03 — Haldamulla (Badulla)</title></circle>
+<circle cx="367.2" cy="785.9" r="2.6"><title>R04 — Hali Ela (Badulla)</title></circle>
+<circle cx="397.5" cy="795.7" r="2.6"><title>R05 — Palgahatanna (Badulla)</title></circle>
+<circle cx="383.2" cy="793.4" r="2.6"><title>R06 — Spring Vally (Badulla)</title></circle>
+<circle cx="383.7" cy="789.0" r="2.6"><title>R07 — Uva Wellassa (Badulla)</title></circle>
+<circle cx="351.9" cy="781.8" r="2.6"><title>R08 — Wewegama (Badulla)</title></circle>
+<circle cx="281.3" cy="838.4" r="2.6"><title>R09 — Bogawanthalawa (Nuwara Eliya)</title></circle>
+<circle cx="295.4" cy="751.3" r="2.6"><title>R10 — Daraoya (Nuwara Eliya)</title></circle>
+<circle cx="317.4" cy="769.1" r="2.6"><title>R11 — Kandapola (Nuwara Eliya)</title></circle>
+<circle cx="260.0" cy="805.9" r="2.6"><title>R12 — Kotagala (Nuwara Eliya)</title></circle>
+<circle cx="268.8" cy="767.9" r="2.6"><title>R13 — Kotmale (Nuwara Eliya)</title></circle>
+<circle cx="272.0" cy="776.8" r="2.6"><title>R14 — Maldeniya (Nuwara Eliya)</title></circle>
+<circle cx="298.0" cy="800.4" r="2.6"><title>R15 — Nanu Oya (Nuwara Eliya)</title></circle>
+<circle cx="343.1" cy="758.4" r="2.6"><title>R16 — Nildandahinna (Nuwara Eliya)</title></circle>
+<circle cx="226.4" cy="762.6" r="2.6"><title>R17 — Dolosbage (Kandy)</title></circle>
+<circle cx="277.6" cy="732.4" r="2.6"><title>R18 — Galaha (Kandy)</title></circle>
+<circle cx="241.9" cy="718.1" r="2.6"><title>R19 — Kadugannawa (Kandy)</title></circle>
+<circle cx="241.5" cy="750.8" r="2.6"><title>R20 — Kuruduwatta (Kandy)</title></circle>
+<circle cx="315.8" cy="709.1" r="2.6"><title>R21 — M. Mahanuwara (Kandy)</title></circle>
+<circle cx="259.7" cy="751.7" r="2.6"><title>R22 — Pussellawa (Kandy)</title></circle>
+<circle cx="332.4" cy="701.1" r="2.6"><title>R23 — Ududumbara (Kandy)</title></circle>
+<circle cx="281.4" cy="674.5" r="2.6"><title>R24 — Alkaduwa (Matale)</title></circle>
+<circle cx="280.9" cy="637.8" r="2.6"><title>R25 — Gammaduwa (Matale)</title></circle>
+<circle cx="299.9" cy="644.9" r="2.6"><title>R26 — Riverstan (Matale)</title></circle>
+<circle cx="224.0" cy="742.6" r="2.6"><title>R27 — Aranayake (Kegalle)</title></circle>
+<circle cx="172.2" cy="730.2" r="2.6"><title>R28 — Dedigama (Kegalle)</title></circle>
+<circle cx="175.2" cy="812.5" r="2.6"><title>R29 — Dehiovita (Kegalle)</title></circle>
+<circle cx="209.1" cy="800.2" r="2.6"><title>R30 — Noori (Kegalle)</title></circle>
+<circle cx="189.0" cy="748.3" r="2.6"><title>R31 — Gatiyamulla (Kegalle)</title></circle>
+<circle cx="194.9" cy="718.4" r="2.6"><title>R32 — Kegalu MV (Kegalle)</title></circle>
+<circle cx="210.4" cy="784.2" r="2.6"><title>R33 — Kitulgala (Kegalle)</title></circle>
+<circle cx="233.7" cy="658.3" r="2.6"><title>R34 — Ridigama (Kurunegala)</title></circle>
+<circle cx="208.9" cy="669.8" r="2.6"><title>R35 — Walpolakanda (Kurunegala)</title></circle>
+<circle cx="219.7" cy="872.3" r="2.6"><title>R36 — Pelwadiya (Ratnapura)</title></circle>
+<circle cx="255.4" cy="900.6" r="2.6"><title>R37 — Kahawatta (Ratnapura)</title></circle>
+<circle cx="223.4" cy="891.2" r="2.6"><title>R38 — Niwithigal Town (Ratnapura)</title></circle>
+<circle cx="199.5" cy="874.9" r="2.6"><title>R39 — Elapatha (Ratnapura)</title></circle>
+<circle cx="198.5" cy="906.3" r="2.6"><title>R40 — Meepagama (Ratnapura)</title></circle>
+<circle cx="147.7" cy="851.2" r="2.6"><title>R41 — Ingiriya (Kalutara)</title></circle>
+<circle cx="150.0" cy="876.1" r="2.6"><title>R42 — Bulathsinhala (Kalutara)</title></circle>
+<circle cx="164.4" cy="911.5" r="2.6"><title>R43 — Baduraliya (Kalutara)</title></circle>
+<circle cx="152.0" cy="916.9" r="2.6"><title>R44 — Agalawaththa (Kalutara)</title></circle>
+<circle cx="154.6" cy="949.0" r="2.6"><title>R45 — Walallavita MV (Kalutara)</title></circle>
+<circle cx="197.1" cy="1022.5" r="2.6"><title>R46 — Yakkalamulla (Galle)</title></circle>
+<circle cx="150.7" cy="1002.5" r="2.6"><title>R47 — Baddegama (Galle)</title></circle>
+<circle cx="176.0" cy="996.1" r="2.6"><title>R48 — Nagoda (Galle)</title></circle>
+<circle cx="153.5" cy="968.1" r="2.6"><title>R49 — Elpitiya (Galle)</title></circle>
+<circle cx="197.5" cy="947.3" r="2.6"><title>R50 — Neluwa (Galle)</title></circle>
+<circle cx="206.4" cy="965.0" r="2.6"><title>R51 — Kalubowitiyana (Matara)</title></circle>
+<circle cx="232.3" cy="979.5" r="2.6"><title>R52 — Morawaka (Matara)</title></circle>
+<circle cx="239.5" cy="960.6" r="2.6"><title>R53 — Pallegama (Matara)</title></circle>
+<circle cx="259.2" cy="978.4" r="2.6"><title>R54 — Bengamuwa (Matara)</title></circle>
+<circle cx="268.1" cy="969.6" r="2.6"><title>R55 — Urubokka (Matara)</title></circle>
+<circle cx="278.9" cy="969.4" r="2.6"><title>R56 — Madakanda (Hambantota)</title></circle>
+<circle cx="278.9" cy="1007.0" r="2.6"><title>R57 — Walasmulla (Hambantota)</title></circle>
+<circle cx="269.4" cy="989.4" r="2.6"><title>R58 — Warapitiya (Hambantota)</title></circle>
+<circle cx="400.7" cy="821.0" r="2.6"><title>R59 — Dewathura Pri. (Moneragala)</title></circle>
+<circle cx="419.8" cy="754.5" r="2.6"><title>R60 — Yalkumbura (Moneragala)</title></circle>
+<circle cx="389.7" cy="852.3" r="2.6"><title>R61 — Wellawaya (Moneragala)</title></circle>
+<circle cx="172.4" cy="823.0" r="2.6"><title>R62 — Eheliyagoda Town (Ratnapura)</title></circle>
+<circle cx="241.9" cy="910.5" r="2.6"><title>R63 — Endane (Ratnapura)</title></circle>
+<circle cx="210.3" cy="827.8" r="2.6"><title>R64 — Erathna MV (Ratnapura)</title></circle>
+<circle cx="329.1" cy="878.0" r="2.6"><title>R65 — Kaltota (Ratnapura)</title></circle>
+<circle cx="173.9" cy="863.1" r="2.6"><title>R66 — Namunuthenna (Ratnapura)</title></circle>
+<circle cx="286.4" cy="960.3" r="2.6"><title>R67 — Omalpe (Ratnapura)</title></circle>
+<circle cx="281.8" cy="857.6" r="2.6"><title>R68 — Pinnawala (Ratnapura)</title></circle>
+<circle cx="237.1" cy="928.9" r="2.6"><title>R69 — Rambuka MV (Ratnapura)</title></circle>
+<circle cx="205.3" cy="865.2" r="2.6"><title>R70 — Saman Pedasa (Ratnapura)</title></circle>
+<circle cx="269.1" cy="932.0" r="2.6"><title>R71 — Suriyakanda (Ratnapura)</title></circle>
+<circle cx="275.2" cy="950.1" r="2.6"><title>R72 — Ulinduwawa (Ratnapura)</title></circle>
+<circle cx="269.9" cy="855.5" r="2.6"><title>R73 — Waleboda (Ratnapura)</title></circle>
+<circle cx="290.7" cy="890.6" r="2.6"><title>R74 — Kongasthenna (Ratnapura)</title></circle>
+<circle cx="248.4" cy="861.9" r="2.6"><title>R75 — Wewelwaththa (Ratnapura)</title></circle>
+<circle cx="229.8" cy="904.7" r="2.6"><title>RT127 — Delwala (Ratnapura)</title></circle>
+<circle cx="262.7" cy="857.4" r="2.6"><title>RT128 — Egoda waleboda (Ratnapura)</title></circle>
+<circle cx="220.3" cy="852.0" r="2.6"><title>RT129 — Gileemale (Ratnapura)</title></circle>
+<circle cx="318.6" cy="854.9" r="2.6"><title>RT130 — Halpe (Ratnapura)</title></circle>
+<circle cx="172.2" cy="848.9" r="2.6"><title>RT131 — Hindurangala (Ratnapura)</title></circle>
+<circle cx="154.7" cy="847.4" r="2.6"><title>RT132 — Karandana (Ratnapura)</title></circle>
+<circle cx="267.8" cy="901.7" r="2.6"><title>RT133 — Makandura (Ratnapura)</title></circle>
+<circle cx="199.2" cy="895.8" r="2.6"><title>RT134 — Pimbura (Ratnapura)</title></circle>
+<circle cx="179.2" cy="880.3" r="2.6"><title>RT135 — Pitakanda (Ratnapura)</title></circle>
+<circle cx="205.4" cy="845.9" r="2.6"><title>RT136 — Paragalathenna (Ratnapura)</title></circle>
+<circle cx="288.8" cy="934.5" r="2.6"><title>RT137 — Dambemada (Ratnapura)</title></circle>
+<circle cx="280.1" cy="883.2" r="2.6"><title>RT138 — Gawaranhena (Ratnapura)</title></circle>
+<circle cx="270.1" cy="893.3" r="2.6"><title>RT139 — Haththella (Ratnapura)</title></circle>
+<circle cx="247.5" cy="873.4" r="2.6"><title>RT140 — Hetttikanda (Ratnapura)</title></circle>
+<circle cx="295.4" cy="852.5" r="2.6"><title>RT141 — Ihalagalagama (Ratnapura)</title></circle>
+<circle cx="289.7" cy="878.4" r="2.6"><title>RT142 — Kahatapitiya (Ratnapura)</title></circle>
+<circle cx="212.2" cy="893.3" r="2.6"><title>RT143 — Karawita (Ratnapura)</title></circle>
+<circle cx="185.6" cy="874.1" r="2.6"><title>RT144 — Kawichchikanda (Ratnapura)</title></circle>
+<circle cx="230.8" cy="848.1" r="2.6"><title>RT145 — Kudawa (Ratnapura)</title></circle>
+<circle cx="238.7" cy="903.0" r="2.6"><title>RT146 — Madalagama (Ratnapura)</title></circle>
+<circle cx="307.1" cy="845.6" r="2.6"><title>RT147 — Nanperial (Ratnapura)</title></circle>
+<circle cx="310.5" cy="887.5" r="2.6"><title>RT148 — Rajawaka (Ratnapura)</title></circle>
+<circle cx="207.8" cy="877.6" r="2.6"><title>RT149 — Rabukkanda (Ratnapura)</title></circle>
+<circle cx="265.5" cy="869.0" r="2.6"><title>RT150 — Samanalawatta (Ratnapura)</title></circle>
+<circle cx="386.6" cy="804.1" r="2.6"><title>S01 — Beddagama Springvale (Badulla)</title></circle>
+<circle cx="405.8" cy="785.7" r="2.6"><title>S02 — Garandiella, Passara (Badulla)</title></circle>
+<circle cx="321.3" cy="806.3" r="2.6"><title>S03 — Boragass, Silmiyapura (Badulla)</title></circle>
+<circle cx="315.0" cy="741.8" r="2.6"><title>S04 — Udakanda (Nuwara Eliya)</title></circle>
+<circle cx="275.0" cy="720.1" r="2.6"><title>S05 — Pooliyadda (Kandy)</title></circle>
+<circle cx="295.4" cy="706.6" r="2.6"><title>S06 — Digana (Kandy)</title></circle>
+<circle cx="243.8" cy="733.6" r="2.6"><title>S07 — Maweekumbura (Kandy)</title></circle>
+<circle cx="337.2" cy="683.4" r="2.6"><title>S08 — Kalugaloya (Kandy)</title></circle>
+<circle cx="267.4" cy="650.6" r="2.6"><title>S09 — Dunkalawaththa (Matale)</title></circle>
+<circle cx="277.9" cy="665.4" r="2.6"><title>S10 — Bandarapola Tea Factory (Matale)</title></circle>
+<circle cx="173.1" cy="765.9" r="2.6"><title>S11 — Moodugamuwa (Kegalle)</title></circle>
+<circle cx="204.9" cy="766.6" r="2.6"><title>S12 — Amanawala (Kegalle)</title></circle>
+<circle cx="165.2" cy="788.2" r="2.6"><title>S13 — Kamburapola (Kegalle)</title></circle>
+<circle cx="229.6" cy="936.7" r="2.6"><title>S14 — Hapugoda (Ratnapura)</title></circle>
+<circle cx="258.9" cy="924.7" r="2.6"><title>S15 — Botiyathenna (Ratnapura)</title></circle>
+<circle cx="294.3" cy="902.2" r="2.6"><title>S16 — Hatangala (Ratnapura)</title></circle>
+<circle cx="243.6" cy="855.0" r="2.6"><title>S17 — Dehenakanda (Ratnapura)</title></circle>
+<circle cx="207.0" cy="859.7" r="2.6"><title>S18 — Goluwawila (Ratnapura)</title></circle>
+<circle cx="165.0" cy="832.6" r="2.6"><title>S19 — Kiriporuwa (Ratnapura)</title></circle>
+<circle cx="144.5" cy="891.0" r="2.6"><title>S20 — Mahagama, Helkade (Kalutara)</title></circle>
+<circle cx="177.7" cy="904.1" r="2.6"><title>S21 — Athwelthota (Kalutara)</title></circle>
+<circle cx="145.5" cy="978.4" r="2.6"><title>S22 — Ella, Elpitiya (Galle)</title></circle>
+<circle cx="254.7" cy="1018.6" r="2.6"><title>S23 — Horapawita (Matara)</title></circle>
+<circle cx="238.3" cy="1004.3" r="2.6"><title>S24 — Urumuththa (Matara)</title></circle>
+<circle cx="213.1" cy="1015.5" r="2.6"><title>S25 — Pahala Maliduwa (Matara)</title></circle>
+<circle cx="153.3" cy="798.9" r="2.6"><title>S26 — Puwakpitiya Sobasiripura (Colombo)</title></circle>
+<circle cx="110.0" cy="901.6" r="2.6"><title>S27 — Dodangoda (Kalutara)</title></circle>
+<circle cx="251.2" cy="690.4" r="2.6"><title>S28 — Medawala (Kandy)</title></circle>
+<circle cx="268.4" cy="743.4" r="2.6"><title>S29 — Panwilathenna (Kandy)</title></circle>
+<circle cx="297.6" cy="865.3" r="2.6"><title>T01 — Imbulpe (Ratnapura)</title></circle>
+<circle cx="309.6" cy="860.2" r="2.6"><title>T02 — Belihuloya (Ratnapura)</title></circle>
+<circle cx="354.2" cy="845.2" r="2.6"><title>T03 — Haputhale (Badulla)</title></circle>
+<circle cx="302.4" cy="703.3" r="2.6"><title>T04 — Teldeniya (Kandy)</title></circle>
+<circle cx="340.8" cy="692.6" r="2.6"><title>T05 — Poppitiya (Kandy)</title></circle>
+<circle cx="214.1" cy="1040.3" r="2.6"><title>T06 — Kokmaduwa (Matara)</title></circle>
+<circle cx="281.8" cy="692.8" r="2.6"><title>T07 — Wattegama (Kandy)</title></circle>
+<circle cx="239.1" cy="687.4" r="2.6"><title>T08 — Galagedara (Kandy)</title></circle>
+<circle cx="252.7" cy="740.9" r="2.6"><title>T09 — Gampola (Kandy)</title></circle>
+<circle cx="241.0" cy="770.2" r="2.6"><title>T10 — Nawalapitiya (Kandy)</title></circle>
+<circle cx="232.2" cy="788.1" r="2.6"><title>T11 — Ginigathhena (Nuwara Eliya)</title></circle>
+<circle cx="242.5" cy="797.2" r="2.6"><title>T12 — Watawala (Nuwara Eliya)</title></circle>
+<circle cx="259.9" cy="812.3" r="2.6"><title>T13 — Hatton (Nuwara Eliya)</title></circle>
+<circle cx="253.3" cy="829.0" r="2.6"><title>T14 — Maskeliya (Nuwara Eliya)</title></circle>
+<circle cx="235.6" cy="805.8" r="2.6"><title>T15 — Norton (Nuwara Eliya)</title></circle>
+<circle cx="179.2" cy="775.4" r="2.6"><title>T16 — Yatiyanthota (Kegalle)</title></circle>
+<circle cx="276.5" cy="801.2" r="2.6"><title>T17 — Thalawakele (Nuwara Eliya)</title></circle>
+<circle cx="281.7" cy="767.5" r="2.6"><title>T18 — Kothmale (Nuwara Eliya)</title></circle>
+<circle cx="69.8" cy="812.0" r="2.6"><title>T19 — NBRI (Colombo)</title></circle>
+<circle cx="308.1" cy="791.7" r="2.6"><title>T20 — Hawa Eliya (Nuwara Eliya)</title></circle>
+<circle cx="305.4" cy="747.4" r="2.6"><title>T21 — Rikillagaskada (Nuwara Eliya)</title></circle>
+<circle cx="330.5" cy="811.7" r="2.6"><title>T22 — Keppetipola (Badulla)</title></circle>
+<circle cx="361.3" cy="800.7" r="2.6"><title>T23 — Etampitiya (Badulla)</title></circle>
+<circle cx="375.8" cy="778.9" r="2.6"><title>T24 — Soranatota (Badulla)</title></circle>
+<circle cx="405.1" cy="800.6" r="2.6"><title>T25 — Passara (Badulla)</title></circle>
+<circle cx="417.4" cy="773.3" r="2.6"><title>T26 — Lunugala (Badulla)</title></circle>
+<circle cx="377.1" cy="817.8" r="2.6"><title>T27 — Ella (Badulla)</title></circle>
+<circle cx="395.1" cy="812.1" r="2.6"><title>T28 — Kanawarella (Badulla)</title></circle>
+<circle cx="353.5" cy="834.9" r="2.6"><title>T29 — Diyathalawa (Badulla)</title></circle>
+<circle cx="366.7" cy="851.2" r="2.6"><title>T30 — Koslanda (Badulla)</title></circle>
+<circle cx="75.1" cy="801.1" r="2.6"><title>T31 — Meetotamulla (Colombo)</title></circle>
+<circle cx="127.7" cy="891.4" r="2.6"><title>T32 — Neboda (Kalutara)</title></circle>
+<circle cx="179.0" cy="924.9" r="2.6"><title>T33 — Hendigalla (Kalutara)</title></circle>
+<circle cx="187.8" cy="960.3" r="2.6"><title>T34 — Hiniduma (Galle)</title></circle>
+<circle cx="203.3" cy="1037.3" r="2.6"><title>T35 — Imaduwa (Galle)</title></circle>
+<circle cx="230.8" cy="1043.7" r="2.6"><title>T36 — Malimboda (Matara)</title></circle>
+<circle cx="258.0" cy="993.7" r="2.6"><title>T38 — Mawarala (Matara)</title></circle>
+<circle cx="253.5" cy="962.6" r="2.6"><title>T39 — Diyadawa (Matara)</title></circle>
+<circle cx="357.1" cy="851.2" r="2.6"><title>T40 — Nikapotha (Badulla)</title></circle>
+<circle cx="363.1" cy="840.9" r="2.6"><title>T41 — Dambethenna (Badulla)</title></circle>
+<circle cx="376.0" cy="841.8" r="2.6"><title>T42 — Poonagala (Badulla)</title></circle>
+<circle cx="373.4" cy="836.6" r="2.6"><title>T43 — Liyangahawela (Badulla)</title></circle>
+<circle cx="336.8" cy="829.0" r="2.6"><title>T44 — Boralanda (Badulla)</title></circle>
+<circle cx="342.7" cy="808.5" r="2.6"><title>T45 — Welimada (Badulla)</title></circle>
+<circle cx="349.7" cy="793.1" r="2.6"><title>T46 — Rahupola (Badulla)</title></circle>
+<circle cx="361.1" cy="773.8" r="2.6"><title>T47 — Galauda (Badulla)</title></circle>
+<circle cx="365.4" cy="739.0" r="2.6"><title>T48 — Kandeketiya (Badulla)</title></circle>
+<circle cx="403.0" cy="771.2" r="2.6"><title>T49 — Madolsima (Badulla)</title></circle>
+<circle cx="388.4" cy="821.1" r="2.6"><title>T50 — Ballaketuwa (Badulla)</title></circle>
+<circle cx="395.4" cy="727.0" r="2.6"><title>T51 — Rideemaliyadda (Badulla)</title></circle>
+<circle cx="336.5" cy="841.4" r="2.6"><title>T52 — Idalgashinna (Badulla)</title></circle>
+<circle cx="298.7" cy="822.3" r="2.6"><title>T53 — Dayagama (Nuwara Eliya)</title></circle>
+<circle cx="319.5" cy="820.6" r="2.6"><title>T54 — Pattipola (Badulla)</title></circle>
+<circle cx="332.7" cy="768.8" r="2.6"><title>T55 — Harasbedda (Nuwara Eliya)</title></circle>
+<circle cx="277.6" cy="780.9" r="2.6"><title>T56 — Poodalu Oya (Nuwara Eliya)</title></circle>
+<circle cx="231.4" cy="802.7" r="2.6"><title>T57 — Lakshapana (Nuwara Eliya)</title></circle>
+<circle cx="307.6" cy="775.2" r="2.6"><title>T58 — Mandaran Nuwara (Nuwara Eliya)</title></circle>
+<circle cx="316.6" cy="752.1" r="2.6"><title>T59 — Munwaththa (Nuwara Eliya)</title></circle>
+<circle cx="345.2" cy="770.3" r="2.6"><title>T60 — Madulla (Nuwara Eliya)</title></circle>
+<circle cx="251.9" cy="787.7" r="2.6"><title>T61 — Westhall (Kandy)</title></circle>
+<circle cx="278.2" cy="752.8" r="2.6"><title>T62 — Pupuressa (Kandy)</title></circle>
+<circle cx="290.0" cy="735.9" r="2.6"><title>T63 — Deltota (Kandy)</title></circle>
+<circle cx="363.7" cy="723.5" r="2.6"><title>T64 — Minipe (Kandy)</title></circle>
+<circle cx="339.0" cy="711.4" r="2.6"><title>T65 — Pitawala (Kandy)</title></circle>
+<circle cx="305.4" cy="697.2" r="2.6"><title>T66 — Makuldeniya (Kandy)</title></circle>
+<circle cx="298.5" cy="678.2" r="2.6"><title>T67 — Panwila (Kandy)</title></circle>
+<circle cx="254.5" cy="681.9" r="2.6"><title>T68 — Poojapitiya (Kandy)</title></circle>
+<circle cx="234.5" cy="698.6" r="2.6"><title>T69 — Weliwita (Kandy)</title></circle>
+<circle cx="215.3" cy="812.9" r="2.6"><title>T70 — Maliboda (Kegalle)</title></circle>
+<circle cx="207.8" cy="749.2" r="2.6"><title>T71 — Ganthuna (Kegalle)</title></circle>
+<circle cx="173.1" cy="752.5" r="2.6"><title>T72 — Lenagala (Kegalle)</title></circle>
+<circle cx="219.1" cy="719.0" r="2.6"><title>T73 — Mawanella (Kegalle)</title></circle>
+<circle cx="216.2" cy="701.3" r="2.6"><title>T74 — Kadigamuwa (Kegalle)</title></circle>
+<circle cx="151.5" cy="775.3" r="2.6"><title>T75 — Amithirigala (Kegalle)</title></circle>
+<circle cx="257.7" cy="672.4" r="2.6"><title>T76 — Rambuke Ela (Kandy)</title></circle>
+<circle cx="269.1" cy="673.6" r="2.6"><title>T77 — Ukuwela (Matale)</title></circle>
+<circle cx="322.2" cy="628.5" r="2.6"><title>T78 — Laggala (Matale)</title></circle>
+<circle cx="289.1" cy="605.0" r="2.6"><title>T79 — Kongalawela (Matale)</title></circle>
+<circle cx="242.2" cy="617.0" r="2.6"><title>T80 — Udakendawala (Kurunegala)</title></circle>
+<circle cx="298.0" cy="789.3" r="2.6"><title>T81 — Shanthipura (Nuwara Eliya)</title></circle>
+</g>
+<text x="28" y="1080" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7c8d">Outline: Natural Earth (public domain)</text>
+</svg>

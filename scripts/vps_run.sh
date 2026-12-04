@@ -17,6 +17,11 @@ if [ -f stations.csv ]; then git add -A -- stations.csv; fi
 if [ -f stations.md ]; then git add -A -- stations.md; fi
 if [ -d state ]; then git add -A -- state; fi
 
+if [ -f stations.csv ] && ! git diff --cached --quiet -- stations.csv; then
+  python3 -I scripts/make_map.py
+  git add -A -- assets
+fi
+
 ahead=0
 if git rev-parse --verify --quiet origin/main >/dev/null; then
   ahead="$(git rev-list --count origin/main..HEAD)"

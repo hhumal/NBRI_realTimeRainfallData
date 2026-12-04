@@ -7,6 +7,13 @@ The source site exposes **only the current snapshot** — it has no history or e
 endpoint — so data that is not captured as it appears is lost permanently. This
 repository polls the live API every 5 minutes and appends each new reading.
 
+## Gauge map
+
+![Rainfall gauge locations across Sri Lanka](assets/gauge-map.svg)
+
+Generated from `stations.csv` by `scripts/make_map.py`; the outline is Natural Earth
+1:50m (public domain).
+
 ## Source
 
 | | |
