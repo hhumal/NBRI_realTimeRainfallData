@@ -56,8 +56,8 @@ date_time_local,fetched_at_utc,curr_mm,1h_mm,24h_mm,48h_mm,72h_mm,diff_mm,rain_1
 | `1h_mm` | Provider's 1-hour field. It returns null for every gauge, so it is always empty here |
 | `24h_mm`, `48h_mm`, `72h_mm` | Rolling 24/48/72-hour rainfall totals in mm |
 | `diff_mm` | Change in `curr_mm` since the previous stored reading, mm (spans gaps if readings were missed) |
-| `rain_15m_mm` | Rainfall in the 15 minutes ending at `date_time_local`, mm. The `curr_mm` change when the previous reading is exactly 15 minutes earlier on the same day; blank across a gap or the daily reset |
-| `rain_1h_mm` | Rainfall in the 60 minutes ending at `date_time_local`, mm. The `curr_mm` change from a reading exactly 60 minutes earlier on the same day; blank if that reading is missing or the daily total reset |
+| `rain_15m_mm` | Rainfall in the 15 minutes ending at `date_time_local`, mm. The `curr_mm` change over an exact 15-minute step within the same 08:30–08:30 agro-day; for the interval ending at the 08:30 reset it uses the provider's `diff_mm` |
+| `rain_1h_mm` | Rainfall in the 60 minutes ending at `date_time_local`, mm. The sum of the four consecutive 15-minute values; blank if any of them is missing |
 | `r_status` | Reading status as published (observed `0` = no data, `1` = normal, `2` = warning) |
 | `c_status`, `s_status`, `s_status_error` | Connection/sensor flags as published |
 | `live_status_label` | Site's human-readable status, e.g. `Normal`, `No Data (24 hours)`, `Warning Level 1` |
@@ -80,11 +80,12 @@ readable directory of the same gauges, grouped by district, with links to each d
 - **Timezone:** `date_time_local` is Sri Lanka local time (Asia/Colombo, UTC+05:30, no
   daylight saving) and `fetched_at_utc` is UTC. Both use plain `YYYY-MM-DD HH:MM:SS`, so
   Excel opens them as datetimes.
-- **`curr_mm` resets at 08:30 local**, not midnight — the agro-meteorological day. Derived
-  intervals that span the reset are left blank rather than guessed.
-- **`rain_15m_mm` and `rain_1h_mm` are derived, not published.** They are the change in
-  `curr_mm` over an exact 15- or 60-minute step. When the needed earlier reading is
-  missing, or the daily total resets, the column is blank rather than attributing a
+- **`curr_mm` resets at 08:30 local**, not midnight — the agro-meteorological day. The
+  interval ending at the reset takes its value from the provider's `diff_mm`, so that
+  15-minute reading is not lost.
+- **`rain_15m_mm` and `rain_1h_mm` are derived, not published.** `rain_15m_mm` is the
+  `curr_mm` change over an exact 15-minute step; `rain_1h_mm` sums four such steps.
+  Either is blank when the readings it needs are missing, rather than attributing a
   longer gap to the interval.
 - **Duplicates are prevented** by `(gauge, date_time_local)`; a repeated poll appends nothing.
 - **Out-of-order readings are dropped** rather than inserted, keeping each file

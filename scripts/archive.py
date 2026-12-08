@@ -237,68 +237,105 @@ def recent_rows(path: Path, limit: int = 12) -> list[dict[str, str]]:
     return rows
 
 
-def compute_rain_15m(prev: dict[str, str] | None, date_time: str, curr: str) -> str:
+def agro_day(value: str) -> str:
+    """The 08:30-to-08:30 agro-meteorological day a timestamp belongs to."""
+    try:
+        stamp = datetime.strptime(value, "%Y-%m-%d %H:%M:%S")
+    except ValueError:
+        return ""
+    return (stamp - timedelta(hours=8, minutes=30)).strftime("%Y-%m-%d")
+
+
+def non_negative(value: str) -> str:
+    if value in (None, ""):
+        return ""
+    try:
+        number = float(value)
+    except ValueError:
+        return ""
+    return f"{number:.2f}" if number >= 0 else ""
+
+
+def compute_rain_15m(
+    prev: dict[str, str] | None, date_time: str, curr: str, diff: str
+) -> str:
     """Rainfall in the 15 minutes ending at `date_time`.
 
-    `curr_mm` is a running daily total, so the interval rain is its change since
-    the previous reading. It is only attributed when that reading is exactly 15
-    minutes earlier on the same day; otherwise the change spans a gap or a reset
-    and the value is left blank rather than guessed.
+    `curr_mm` is a running total that resets at 08:30 local. Within one agro-day
+    the interval rain is the change since the previous reading; across the 08:30
+    reset the running total starts over, so the provider's own `diff_mm` is used
+    for the interval that just ended. Blank when no exact 15-minute predecessor
+    exists or the value is missing.
     """
     if prev is None or not curr:
         return ""
     prev_dt = prev.get("date_time_local", "")
     prev_curr = prev.get("curr_mm", "")
-    if not prev_dt or not prev_curr or prev_dt[:10] != date_time[:10]:
+    if not prev_dt:
         return ""
     try:
         start = datetime.strptime(prev_dt, "%Y-%m-%d %H:%M:%S")
         end = datetime.strptime(date_time, "%Y-%m-%d %H:%M:%S")
+    except ValueError:
+        return ""
+    if (end - start).total_seconds() != 900:
+        return ""
+    if agro_day(prev_dt) != agro_day(date_time):
+        return non_negative(diff)
+    if not prev_curr:
+        return ""
+    try:
         value = round(float(curr) - float(prev_curr), 2)
     except ValueError:
         return ""
-    if (end - start).total_seconds() != 900 or value < 0:
-        return ""
-    return f"{value:.2f}"
+    return f"{value:.2f}" if value >= 0 else ""
 
 
-def compute_rain_1h(history: list[dict[str, str]], date_time: str, curr: str) -> str:
-    """Rainfall in the 60 minutes ending at `date_time`, from the running total."""
-    if not curr:
+def compute_rain_1h(
+    history: list[dict[str, str]], date_time: str, rain_15m: str
+) -> str:
+    """Sum of the four 15-minute values ending at `date_time`.
+
+    Summing the intervals (rather than differencing the running total) keeps the
+    hour correct when its window spans the 08:30 reset. Blank if any of the four
+    is missing.
+    """
+    if not rain_15m:
         return ""
     try:
         end = datetime.strptime(date_time, "%Y-%m-%d %H:%M:%S")
     except ValueError:
         return ""
-    target = (end - timedelta(minutes=60)).strftime("%Y-%m-%d %H:%M:%S")
-    if target[:10] != date_time[:10]:
+
+    lookup = {
+        row.get("date_time_local", ""): row.get("rain_15m_mm", "") for row in history
+    }
+    values = [rain_15m]
+    for step in (1, 2, 3):
+        stamp = (end - timedelta(minutes=15 * step)).strftime("%Y-%m-%d %H:%M:%S")
+        value = lookup.get(stamp)
+        if value in (None, ""):
+            return ""
+        values.append(value)
+    try:
+        total = round(sum(float(value) for value in values), 2)
+    except ValueError:
         return ""
-    for row in reversed(history):
-        if row.get("date_time_local") != target:
-            continue
-        prev_curr = row.get("curr_mm", "")
-        if not prev_curr:
-            return ""
-        try:
-            value = round(float(curr) - float(prev_curr), 2)
-        except ValueError:
-            return ""
-        return f"{value:.2f}" if value >= 0 else ""
-    return ""
+    return f"{total:.2f}"
 
 
 def as_text(value) -> str:
     return "" if value is None else str(value)
 
 
-def ensure_schema(path: Path, lat: str, lng: str) -> bool:
+def ensure_schema(path: Path, lat: str, lng: str, force: bool = False) -> bool:
     """Bring an older file (heading, columns, or timestamp format) up to date."""
     if not path.exists() or path.stat().st_size == 0:
         return False
 
     with path.open(encoding="utf-8", newline="") as handle:
         header = handle.readline().rstrip("\r\n")
-    if header == ",".join(CSV_COLUMNS):
+    if header == ",".join(CSV_COLUMNS) and not force:
         return False
 
     with path.open(encoding="utf-8", newline="") as handle:
@@ -321,12 +358,21 @@ def ensure_schema(path: Path, lat: str, lng: str) -> bool:
         if lng and not new["lng"]:
             new["lng"] = lng
         new["rain_15m_mm"] = compute_rain_15m(
-            history[-1] if history else None, new["date_time_local"], new["curr_mm"]
+            history[-1] if history else None,
+            new["date_time_local"],
+            new["curr_mm"],
+            new["diff_mm"],
         )
-        new["rain_1h_mm"] = compute_rain_1h(history, new["date_time_local"], new["curr_mm"])
+        new["rain_1h_mm"] = compute_rain_1h(
+            history, new["date_time_local"], new["rain_15m_mm"]
+        )
         body.append([new[column] for column in CSV_COLUMNS])
         history.append(
-            {"date_time_local": new["date_time_local"], "curr_mm": new["curr_mm"]}
+            {
+                "date_time_local": new["date_time_local"],
+                "curr_mm": new["curr_mm"],
+                "rain_15m_mm": new["rain_15m_mm"],
+            }
         )
         if len(history) > 12:
             history = history[-12:]
@@ -510,6 +556,11 @@ def main() -> int:
     parser.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
     parser.add_argument("--per-page", type=int, default=PER_PAGE)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument(
+        "--recompute-derived",
+        action="store_true",
+        help="rewrite every file, recomputing rain_15m_mm and rain_1h_mm",
+    )
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
@@ -545,7 +596,10 @@ def main() -> int:
 
         path = data_dir / file_map[station_id]
         if not args.dry_run and ensure_schema(
-            path, as_text(record.get("lat")), as_text(record.get("lng"))
+            path,
+            as_text(record.get("lat")),
+            as_text(record.get("lng")),
+            force=args.recompute_derived,
         ):
             migrated += 1
 
@@ -564,8 +618,10 @@ def main() -> int:
 
         local_dt = excel_datetime(date_time)
         curr = as_text(record.get("curr_mm"))
-        rain_15m = compute_rain_15m(last, local_dt, curr)
-        rain_1h = compute_rain_1h(history, local_dt, curr)
+        rain_15m = compute_rain_15m(
+            last, local_dt, curr, as_text(record.get("diff_mm"))
+        )
+        rain_1h = compute_rain_1h(history, local_dt, rain_15m)
 
         if args.dry_run:
             appended += 1
