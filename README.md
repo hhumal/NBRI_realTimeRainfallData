@@ -1,5 +1,7 @@
 # NBRI real-time rainfall archive
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=nbri-rain-gauges)
+
 An unofficial, continuously-updated archive of the rainfall readings published at
 <https://realtimerainfallmap.nbri.lk/>. One CSV per gauge, appended every 15 minutes.
 
