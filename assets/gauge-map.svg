@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="1090" viewBox="0 0 620 1090" role="img" aria-label="Map of Sri Lanka with rainfall gauge locations">
 <rect width="100%" height="100%" fill="#eaf2f9"/>
-<text x="28" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#2c3e50">Sri Lanka rainfall gauges (481)</text>
+<text x="28" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#2c3e50">Sri Lanka rainfall gauges (482)</text>
 <g fill="#dde6ee" stroke="#7f95a8" stroke-width="1.1" stroke-linejoin="round">
 <path d="M 96.0 93.8 L 79.7 96.6 L 66.9 79.2 L 63.9 71.7 L 67.2 66.6 L 70.8 63.9 L 75.0 64.8 L 81.1 81.1 L 96.0 93.8 Z"/>
 <path d="M 71.4 246.0 L 78.9 265.9 L 57.5 252.3 L 43.3 241.0 L 38.4 231.9 L 67.6 242.1 L 71.4 246.0 Z"/>
@@ -96,6 +96,7 @@
 <circle cx="158.4" cy="670.3" r="2.6"><title>KU085 — Narammala (Kurunegala)</title></circle>
 <circle cx="227.4" cy="627.6" r="2.6"><title>KU086 — Gokarella (Kurunegala)</title></circle>
 <circle cx="237.9" cy="590.4" r="2.6"><title>KU111 — Pansiyagama (Kurunegala)</title></circle>
+<circle cx="156.5" cy="705.3" r="2.6"><title>KU245 — Agbowa (Kurunegala)</title></circle>
 <circle cx="150.4" cy="824.4" r="2.6"><title>L01 — Labugama (Colombo)</title></circle>
 <circle cx="161.2" cy="799.4" r="2.6"><title>L02 — Kotahera (Colombo)</title></circle>
 <circle cx="120.2" cy="860.0" r="2.6"><title>L03 — Horana (Kalutara)</title></circle>

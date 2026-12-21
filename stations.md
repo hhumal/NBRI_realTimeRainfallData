@@ -1,6 +1,6 @@
 # Rainfall gauge directory
 
-481 gauges. Static details only; live readings are in the per-gauge files under `data/`.
+482 gauges. Static details only; live readings are in the per-gauge files under `data/`.
 
 ## Gauges by district
 
@@ -14,7 +14,7 @@
 | Kalutara | 27 |
 | Kandy | 70 |
 | Kegalle | 45 |
-| Kurunegala | 19 |
+| Kurunegala | 20 |
 | Matale | 29 |
 | Matara | 26 |
 | Moneragala | 7 |
@@ -275,6 +275,7 @@
 | L86 | Wee Oya | Kegalle | Yatiyanthota | Jayavindagama | 7.0475 | 80.3204 | [L86_Wee_Oya.csv](data/L86_Wee_Oya.csv) |
 | M28 | Yatideriya Estate | Kegalle | Bulathkohupitiya | Rangalla | 7.1311 | 80.3572 | [M28_Yatideriya_Estate.csv](data/M28_Yatideriya_Estate.csv) |
 | T16 | Yatiyanthota | Kegalle | Yatiyanthota | Yatiyanthota | 7.03398 | 80.2895 | [T16_Yatiyanthota.csv](data/T16_Yatiyanthota.csv) |
+| KU245 | Agbowa | Kurunegala | Alawwa | Abbowa | 7.3008 | 80.2019 | [KU245_Agbowa.csv](data/KU245_Agbowa.csv) |
 | M05 | Dambadeniya | Kurunegala | Narammala | Dambadeniya South | 7.3665 | 80.1501 | [M05_Dambadeniya.csv](data/M05_Dambadeniya.csv) |
 | M29 | Delvita | Kurunegala | Rideegama | Delvita | 7.5042 | 80.5459 | [M29_Delvita.csv](data/M29_Delvita.csv) |
 | KU086 | Gokarella | Kurunegala | Ibbagamuwa | Ihala Gokarella | 7.597 | 80.4747 | [KU086_Gokarella.csv](data/KU086_Gokarella.csv) |
