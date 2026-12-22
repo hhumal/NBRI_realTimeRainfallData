@@ -1,6 +1,6 @@
 # Rainfall gauge directory
 
-482 gauges. Static details only; live readings are in the per-gauge files under `data/`.
+483 gauges. Static details only; live readings are in the per-gauge files under `data/`.
 
 ## Gauges by district
 
@@ -11,7 +11,7 @@
 | Galle | 18 |
 | Gampaha | 4 |
 | Hambantota | 6 |
-| Kalutara | 27 |
+| Kalutara | 28 |
 | Kandy | 70 |
 | Kegalle | 45 |
 | Kurunegala | 20 |
@@ -147,6 +147,7 @@
 | L07 | Halwala | Kalutara | Walallavita | Lulbadduwa | 6.406462 | 80.103443 | [L07_Halwala.csv](data/L07_Halwala.csv) |
 | T33 | Hendigalla | Kalutara | Palindanuwara | Ingurudaluwa | 6.4643 | 80.2885 | [T33_Hendigalla.csv](data/T33_Hendigalla.csv) |
 | L03 | Horana | Kalutara | Horana | Wewala West | 6.7117 | 80.0625 | [L03_Horana.csv](data/L03_Horana.csv) |
+| KT187 | Ihala Welfama | Kalutara | Agalawatta | Kithulgoda | 8.098218051870452 | 81.12061591796876 | [KT187_Ihala_Welfama.csv](data/KT187_Ihala_Welfama.csv) |
 | KT041 | Ilukpotha | Kalutara | Palindanuwara | Ilukpatha | 6.574081 | 80.217966 | [KT041_Ilukpotha.csv](data/KT041_Ilukpotha.csv) |
 | R41 | Ingiriya | Kalutara | Ingiriya | Nimalagama | 6.7452 | 80.1682 | [R41_Ingiriya.csv](data/R41_Ingiriya.csv) |
 | S20 | Mahagama, Helkade | Kalutara | Bulathsinhala | Mahagama West | 6.593552 | 80.156013 | [S20_Mahagama_Helkade.csv](data/S20_Mahagama_Helkade.csv) |
