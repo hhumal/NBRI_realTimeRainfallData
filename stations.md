@@ -1,6 +1,6 @@
 # Rainfall gauge directory
 
-486 gauges. Static details only; live readings are in the per-gauge files under `data/`.
+492 gauges. Static details only; live readings are in the per-gauge files under `data/`.
 
 ## Gauges by district
 
@@ -8,10 +8,10 @@
 |---|---:|
 | Badulla | 72 |
 | Colombo | 8 |
-| Galle | 20 |
+| Galle | 24 |
 | Gampaha | 4 |
 | Hambantota | 6 |
-| Kalutara | 29 |
+| Kalutara | 31 |
 | Kandy | 70 |
 | Kegalle | 45 |
 | Kurunegala | 20 |
@@ -119,8 +119,12 @@
 | GL028 | Nakiyadeniya | Galle | Yakkalamulla | Nakiyadeniya | 6.134581 | 80.338219 | [GL028_Nakiyadeniya.csv](data/GL028_Nakiyadeniya.csv) |
 | GL029 | Nelligoda | Galle | Karandeniya | Kaluwalagoda | 6.314118 | 80.110853 | [GL029_Nelligoda.csv](data/GL029_Nelligoda.csv) |
 | R50 | Neluwa | Galle | Neluwa | Neluwa | 6.3791 | 80.3599 | [R50_Neluwa.csv](data/R50_Neluwa.csv) |
+| GL172 | Niyagama | Galle | Niyagama | Niyagama | 6.232015 | 80.261246 | [GL172_Niyagama.csv](data/GL172_Niyagama.csv) |
 | GL030 | Opathha | Galle | Thawalama | Opatha South | 6.266825 | 80.413549 | [GL030_Opathha.csv](data/GL030_Opathha.csv) |
+| GL175 | Pahala Lelwala | Galle | Neluwa | Lelwala | 6.347521 | 80.37596 | [GL175_Pahala_Lelwala.csv](data/GL175_Pahala_Lelwala.csv) |
+| GL173 | Panagala | Galle | Thawalama | Panangala East | 6.262888 | 80.32489 | [GL173_Panagala.csv](data/GL173_Panagala.csv) |
 | GL176 | Pitigala | Galle | Niyagama | Pitigala | 6.360061 | 80.239405 | [GL176_Pitigala.csv](data/GL176_Pitigala.csv) |
+| GL171 | Thanayamgoda | Galle | Nagoda | Parana Thanayamgoda Central | 6.232161 | 80.307856 | [GL171_Thanayamgoda.csv](data/GL171_Thanayamgoda.csv) |
 | L69 | Udugama | Galle | Nagoda | Homadola | 6.2188 | 80.3628 | [L69_Udugama.csv](data/L69_Udugama.csv) |
 | M18 | Wanduramba | Galle | Waduramba | Wanduramba South | 6.1346 | 80.2519 | [M18_Wanduramba.csv](data/M18_Wanduramba.csv) |
 | L10 | Wathurawila | Galle | Elpitiya | Wathuruvila | 6.2284 | 80.2296 | [L10_Wathurawila.csv](data/L10_Wathurawila.csv) |
@@ -150,10 +154,12 @@
 | L07 | Halwala | Kalutara | Walallavita | Lulbadduwa | 6.406462 | 80.103443 | [L07_Halwala.csv](data/L07_Halwala.csv) |
 | T33 | Hendigalla | Kalutara | Palindanuwara | Ingurudaluwa | 6.4643 | 80.2885 | [T33_Hendigalla.csv](data/T33_Hendigalla.csv) |
 | L03 | Horana | Kalutara | Horana | Wewala West | 6.7117 | 80.0625 | [L03_Horana.csv](data/L03_Horana.csv) |
-| KT187 | Ihala Welfama | Kalutara | Agalawatta | Kithulgoda | 8.098218051870452 | 81.12061591796876 | [KT187_Ihala_Welfama.csv](data/KT187_Ihala_Welfama.csv) |
+| KT186 | Iddagoda | Kalutara | Mathugama | Iddagoda West | 6.549536 | 80.107593 | [KT186_Iddagoda.csv](data/KT186_Iddagoda.csv) |
+| KT187 | Ihala Welgama | Kalutara | Bulathsinhala | Ihala Welgama | 6.615536 | 80.199813 | [KT187_Ihala_Welfama.csv](data/KT187_Ihala_Welfama.csv) |
 | KT041 | Ilukpotha | Kalutara | Palindanuwara | Ilukpatha | 6.574081 | 80.217966 | [KT041_Ilukpotha.csv](data/KT041_Ilukpotha.csv) |
 | R41 | Ingiriya | Kalutara | Ingiriya | Nimalagama | 6.7452 | 80.1682 | [R41_Ingiriya.csv](data/R41_Ingiriya.csv) |
 | S20 | Mahagama, Helkade | Kalutara | Bulathsinhala | Mahagama West | 6.593552 | 80.156013 | [S20_Mahagama_Helkade.csv](data/S20_Mahagama_Helkade.csv) |
+| KT185 | Maragahadeniya | Kalutara | Palindanuwara | Maragahadeniya | 6.545516 | 80.227848 | [KT185_Maragahadeniya.csv](data/KT185_Maragahadeniya.csv) |
 | L05 | Matugama | Kalutara | Mathugama | Mathugama East | 6.5158 | 80.1197 | [L05_Matugama.csv](data/L05_Matugama.csv) |
 | KT043 | Millewa | Kalutara | Horana | Pahala Millewa South | 6.792611 | 80.084638 | [KT043_Millewa.csv](data/KT043_Millewa.csv) |
 | KT044 | Molkawa | Kalutara | Bulathsinhala | Molkawa | 6.61049 | 80.233252 | [KT044_Molkawa.csv](data/KT044_Molkawa.csv) |
