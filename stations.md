@@ -1,6 +1,6 @@
 # Rainfall gauge directory
 
-483 gauges. Static details only; live readings are in the per-gauge files under `data/`.
+486 gauges. Static details only; live readings are in the per-gauge files under `data/`.
 
 ## Gauges by district
 
@@ -8,10 +8,10 @@
 |---|---:|
 | Badulla | 72 |
 | Colombo | 8 |
-| Galle | 18 |
+| Galle | 20 |
 | Gampaha | 4 |
 | Hambantota | 6 |
-| Kalutara | 28 |
+| Kalutara | 29 |
 | Kandy | 70 |
 | Kegalle | 45 |
 | Kurunegala | 20 |
@@ -107,6 +107,7 @@
 | CL104 | Waga-Halpe Estate | Colombo | Padukka | Waga East | 6.853771 | 80.143151 | [CL104_Waga-Halpe_Estate.csv](data/CL104_Waga-Halpe_Estate.csv) |
 | GL026 | Akmeemana | Galle | Yakkalamulla | Udubattawa West | 6.086628 | 80.293526 | [GL026_Akmeemana.csv](data/GL026_Akmeemana.csv) |
 | R47 | Baddegama | Galle | Baddegama | Baddegama Town | 6.1687 | 80.1799 | [R47_Baddegama.csv](data/R47_Baddegama.csv) |
+| GL178 | Ela Ihala | Galle | Thawalama | Ela Ihala | 6.371903 | 80.312333 | [GL178_Ela_Ihala.csv](data/GL178_Ela_Ihala.csv) |
 | S22 | Ella, Elpitiya | Galle | Elpitiya | Ella | 6.260413 | 80.159663 | [S22_Ella_Elpitiya.csv](data/S22_Ella_Elpitiya.csv) |
 | R49 | Elpitiya | Galle | Elpitiya | Ketandola Udowita | 6.2997 | 80.1904 | [R49_Elpitiya.csv](data/R49_Elpitiya.csv) |
 | L11 | Godamuna | Galle | Niyagama | Godamuna North | 6.334517 | 80.265916 | [L11_Godamuna.csv](data/L11_Godamuna.csv) |
@@ -119,6 +120,7 @@
 | GL029 | Nelligoda | Galle | Karandeniya | Kaluwalagoda | 6.314118 | 80.110853 | [GL029_Nelligoda.csv](data/GL029_Nelligoda.csv) |
 | R50 | Neluwa | Galle | Neluwa | Neluwa | 6.3791 | 80.3599 | [R50_Neluwa.csv](data/R50_Neluwa.csv) |
 | GL030 | Opathha | Galle | Thawalama | Opatha South | 6.266825 | 80.413549 | [GL030_Opathha.csv](data/GL030_Opathha.csv) |
+| GL176 | Pitigala | Galle | Niyagama | Pitigala | 6.360061 | 80.239405 | [GL176_Pitigala.csv](data/GL176_Pitigala.csv) |
 | L69 | Udugama | Galle | Nagoda | Homadola | 6.2188 | 80.3628 | [L69_Udugama.csv](data/L69_Udugama.csv) |
 | M18 | Wanduramba | Galle | Waduramba | Wanduramba South | 6.1346 | 80.2519 | [M18_Wanduramba.csv](data/M18_Wanduramba.csv) |
 | L10 | Wathurawila | Galle | Elpitiya | Wathuruvila | 6.2284 | 80.2296 | [L10_Wathurawila.csv](data/L10_Wathurawila.csv) |
@@ -143,6 +145,7 @@
 | KT038 | Dharga Town | Kalutara | Beruwala | Nakandalagoda | 6.441016 | 80.021166 | [KT038_Dharga_Town.csv](data/KT038_Dharga_Town.csv) |
 | S27 | Dodangoda | Kalutara | Dodangoda | Dodangoda West-Central | 6.55306 | 80.02331 | [S27_Dodangoda.csv](data/S27_Dodangoda.csv) |
 | KT039 | Galpatha | Kalutara | Millaniya | Galpatha East | 6.635495 | 80.033058 | [KT039_Galpatha.csv](data/KT039_Galpatha.csv) |
+| KT182 | Gorakaduwa | Kalutara | Walallavita | Gorakaduwa | 6.392853 | 80.221578 | [KT182_Gorakaduwa.csv](data/KT182_Gorakaduwa.csv) |
 | KT040 | Govinna | Kalutara | Bulathsinhala | Govinna North | 6.670619 | 80.12134 | [KT040_Govinna.csv](data/KT040_Govinna.csv) |
 | L07 | Halwala | Kalutara | Walallavita | Lulbadduwa | 6.406462 | 80.103443 | [L07_Halwala.csv](data/L07_Halwala.csv) |
 | T33 | Hendigalla | Kalutara | Palindanuwara | Ingurudaluwa | 6.4643 | 80.2885 | [T33_Hendigalla.csv](data/T33_Hendigalla.csv) |
