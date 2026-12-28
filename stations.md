@@ -1,6 +1,6 @@
 # Rainfall gauge directory
 
-492 gauges. Static details only; live readings are in the per-gauge files under `data/`.
+501 gauges. Static details only; live readings are in the per-gauge files under `data/`.
 
 ## Gauges by district
 
@@ -11,15 +11,15 @@
 | Galle | 24 |
 | Gampaha | 4 |
 | Hambantota | 6 |
-| Kalutara | 31 |
+| Kalutara | 32 |
 | Kandy | 70 |
-| Kegalle | 45 |
+| Kegalle | 50 |
 | Kurunegala | 20 |
 | Matale | 29 |
 | Matara | 26 |
 | Moneragala | 7 |
 | Nuwara Eliya | 75 |
-| Ratnapura | 75 |
+| Ratnapura | 78 |
 
 ## All gauges
 
@@ -144,6 +144,7 @@
 | S21 | Athwelthota | Kalutara | Palindanuwara | Athwelthota | 6.543658 | 80.283609 | [S21_Athwelthota.csv](data/S21_Athwelthota.csv) |
 | R43 | Baduraliya | Kalutara | Palindanuwara | Baduraliya | 6.5156 | 80.2324 | [R43_Baduraliya.csv](data/R43_Baduraliya.csv) |
 | KT037 | Bandaragama | Kalutara | Bandaragama | Bandaragama | 6.710768 | 79.988702 | [KT037_Bandaragama.csv](data/KT037_Bandaragama.csv) |
+| KT184 | Bellana | Kalutara | Palindanuwara | Bellana East | 6.5327 | 80.191078 | [KT184_Bellana.csv](data/KT184_Bellana.csv) |
 | R42 | Bulathsinhala | Kalutara | Bulathsinhala | Bulathsinhala | 6.6504 | 80.1772 | [R42_Bulathsinhala.csv](data/R42_Bulathsinhala.csv) |
 | L04 | Delmella | Kalutara | Bulathsinhala | Delmella | 6.6816 | 80.21 | [L04_Delmella.csv](data/L04_Delmella.csv) |
 | KT038 | Dharga Town | Kalutara | Beruwala | Nakandalagoda | 6.441016 | 80.021166 | [KT038_Dharga_Town.csv](data/KT038_Dharga_Town.csv) |
@@ -258,14 +259,17 @@
 | M25 | Galapitamada | Kegalle | Ruwanwella | Galapitamada | 7.1412 | 80.2345 | [M25_Galapitamada.csv](data/M25_Galapitamada.csv) |
 | T71 | Ganthuna | Kegalle | Kegalle | Ganthuna Pallegama North | 7.1336 | 80.3992 | [T71_Ganthuna.csv](data/T71_Ganthuna.csv) |
 | R31 | Gatiyamulla | Kegalle | Bulathkohupitiya | Gettiyamulla | 7.1373 | 80.3272 | [R31_Gatiyamulla.csv](data/R31_Gatiyamulla.csv) |
+| KG227 | Hakbellawaka | Kegalle | Yatiyanthota | Hakbellawaka | 7.000263 | 80.321686 | [KG227_Hakbellawaka.csv](data/KG227_Hakbellawaka.csv) |
 | L39 | Haming Ford | Kegalle | Dehiovita | Elawulla | 6.8473 | 80.3259 | [L39_Haming_Ford.csv](data/L39_Haming_Ford.csv) |
 | KG072 | Hathgampala | Kegalle | Aranayaka | Hathgampola | 7.175135 | 80.432909 | [KG072_Hathgampala.csv](data/KG072_Hathgampala.csv) |
 | L83 | Hemmathagama | Kegalle | Mawanella | Ginihappitiya East | 7.1732 | 80.5001 | [L83_Hemmathagama.csv](data/L83_Hemmathagama.csv) |
+| KG238 | Hettimulla | Kegalle | Kegalle | Makoora | 7.2181 | 80.3577 | [KG238_Hettimulla.csv](data/KG238_Hettimulla.csv) |
 | KG073 | Hiriwadunna | Kegalle | Rambukkana | Yodagama | 7.291026 | 80.386344 | [KG073_Hiriwadunna.csv](data/KG073_Hiriwadunna.csv) |
 | L37 | Imbulpitiya | Kegalle | Dehiovita | Imbulpitiya | 6.8655 | 80.3391 | [L37_Imbulpitiya.csv](data/L37_Imbulpitiya.csv) |
 | T74 | Kadigamuwa | Kegalle | Rambukkana | Kadigamuwa | 7.3161 | 80.4315 | [T74_Kadigamuwa.csv](data/T74_Kadigamuwa.csv) |
 | S13 | Kamburapola | Kegalle | Dehiovita | Uduwila | 6.985138 | 80.235333 | [S13_Kamburapola.csv](data/S13_Kamburapola.csv) |
 | R32 | Kegalu MV | Kegalle | Kegalle | Golahela | 7.2509 | 80.3496 | [R32_Kegalu_MV.csv](data/R32_Kegalu_MV.csv) |
+| KG230 | Kendawa | Kegalle | Bulathkohupitiya | Kendawa | 7.089953 | 80.357664 | [KG230_Kendawa.csv](data/KG230_Kendawa.csv) |
 | KG074 | Kinivita | Kegalle | Warakapola | Kivuldeniya | 7.161222 | 80.253389 | [KG074_Kinivita.csv](data/KG074_Kinivita.csv) |
 | R33 | Kitulgala | Kegalle | Yatiyanthota | Kithulgala North | 7.0003 | 80.4093 | [R33_Kitulgala.csv](data/R33_Kitulgala.csv) |
 | M26 | Kotawella | Kegalle | Rambukkana | Kotawella | 7.3601 | 80.395 | [M26_Kotawella.csv](data/M26_Kotawella.csv) |
@@ -276,8 +280,10 @@
 | L84 | Morontota | Kegalle | Kegalle | Godigamuwa | 7.1757 | 80.3609 | [L84_Morontota.csv](data/L84_Morontota.csv) |
 | R30 | Noori | Kegalle | Deraniyagala | Basnagala | 6.9394 | 80.4043 | [R30_Noori.csv](data/R30_Noori.csv) |
 | KG075 | Poddenikanda | Kegalle | Deraniyagala | Poddenikanda | 6.891156 | 80.407621 | [KG075_Poddenikanda.csv](data/KG075_Poddenikanda.csv) |
+| KG228 | Polpitiya | Kegalle | Yatiyanthota | Polpitiya | 7.033421 | 80.3528 | [KG228_Polpitiya.csv](data/KG228_Polpitiya.csv) |
 | KG076 | Poonahela | Kegalle | Bulathkohupitiya | Wegalla | 7.089026 | 80.311145 | [KG076_Poonahela.csv](data/KG076_Poonahela.csv) |
 | L85 | Sapumalkanda | Kegalle | Dehiovita | Walpola | 6.9601 | 80.3117 | [L85_Sapumalkanda.csv](data/L85_Sapumalkanda.csv) |
+| KG229 | Seeforth | Kegalle | Yatiyanthota | Seeforth | 7.070398 | 80.428038 | [KG229_Seeforth.csv](data/KG229_Seeforth.csv) |
 | L38 | Theligama | Kegalle | Yatiyanthota | Theligama | 6.9988 | 80.3652 | [L38_Theligama.csv](data/L38_Theligama.csv) |
 | M27 | Ussapitiya | Kegalle | Aranayaka | Kariyagama | 7.2118 | 80.4575 | [M27_Ussapitiya.csv](data/M27_Ussapitiya.csv) |
 | KG077 | Waharaka | Kegalle | Ruwanwella | Daluwalana | 7.07473 | 80.19962 | [KG077_Waharaka.csv](data/KG077_Waharaka.csv) |
@@ -460,6 +466,7 @@
 | L32 | Galaboda | Ratnapura | Ratnapura | Galabada | 6.7072 | 80.469 | [L32_Galaboda.csv](data/L32_Galaboda.csv) |
 | L63 | Gavaragiriya | Ratnapura | Ayagama | Gavaragiriya | 6.65296 | 80.2605 | [L63_Gavaragiriya.csv](data/L63_Gavaragiriya.csv) |
 | RT138 | Gawaranhena | Ratnapura | Balangoda | Horaketiya | 6.623098 | 80.677557 | [RT138_Gawaranhena.csv](data/RT138_Gawaranhena.csv) |
+| RT304 | Getaheththa | Ratnapura | Eheliyagoda | Walavita | 6.905815 | 80.226919 | [RT304_Getaheththa.csv](data/RT304_Getaheththa.csv) |
 | L35 | Gettukade | Ratnapura | Eheliyagoda | Karandana North | 6.8246 | 80.2108 | [L35_Gettukade.csv](data/L35_Gettukade.csv) |
 | RT129 | Gileemale | Ratnapura | Ratnapura | Gileemale South | 6.742078 | 80.447523 | [RT129_Gileemale.csv](data/RT129_Gileemale.csv) |
 | S18 | Goluwawila | Ratnapura | Ratnapura | Kospelavinna | 6.712828 | 80.396186 | [S18_Goluwawila.csv](data/S18_Goluwawila.csv) |
@@ -492,6 +499,7 @@
 | L31 | Metihakwala | Ratnapura | Opanayaka | Metihakwala | 6.6333 | 80.6055 | [L31_Metihakwala.csv](data/L31_Metihakwala.csv) |
 | R66 | Namunuthenna | Ratnapura | Ayagama | Dethabada  Kanda | 6.6999 | 80.26907 | [R66_Namunuthenna.csv](data/R66_Namunuthenna.csv) |
 | RT147 | Nanperial | Ratnapura | Imbulpe | Kuburutheniwala | 6.7664 | 80.7814 | [RT147_Nanperial.csv](data/RT147_Nanperial.csv) |
+| RT302 | Napalawa | Ratnapura | Eheliyagoda | Napawala | 6.862518 | 80.219455 | [RT302_Napalawa.csv](data/RT302_Napalawa.csv) |
 | R38 | Niwithigal Town | Ratnapura | Nivithigala | Sidurupitiya | 6.5926 | 80.4595 | [R38_Niwithigal_Town.csv](data/R38_Niwithigal_Town.csv) |
 | L64 | Norogolla | Ratnapura | Nivithigala | Noragalla | 6.62066 | 80.4425 | [L64_Norogolla.csv](data/L64_Norogolla.csv) |
 | R67 | Omalpe | Ratnapura | Kolonna | Omalpe | 6.3297 | 80.7015 | [R67_Omalpe.csv](data/R67_Omalpe.csv) |
@@ -513,6 +521,7 @@
 | M40 | Samanalagama | Ratnapura | Pelmadulla | Devalegama | 6.6302 | 80.509 | [M40_Samanalagama.csv](data/M40_Samanalagama.csv) |
 | RT150 | Samanalawatta | Ratnapura | Balangoda | Ampitiyawatta | 6.677472 | 80.621378 | [RT150_Samanalawatta.csv](data/RT150_Samanalawatta.csv) |
 | R71 | Suriyakanda | Ratnapura | Kolonna | Buluthota | 6.4372 | 80.6351 | [R71_Suriyakanda.csv](data/R71_Suriyakanda.csv) |
+| RT303 | Thoranakada | Ratnapura | Eheliyagoda | Thoranakada | 6.877253 | 80.24572 | [RT303_Thoranakada.csv](data/RT303_Thoranakada.csv) |
 | R72 | Ulinduwawa | Ratnapura | Kolonna | Boraluwageaina | 6.3683 | 80.6584 | [R72_Ulinduwawa.csv](data/R72_Ulinduwawa.csv) |
 | R73 | Waleboda | Ratnapura | Imbulpe | Kattadikanda | 6.7288 | 80.6383 | [R73_Waleboda.csv](data/R73_Waleboda.csv) |
 | L36 | Welangapola | Ratnapura | Weligepola | Ammaduwa | 6.5378 | 80.6534 | [L36_Welangapola.csv](data/L36_Welangapola.csv) |

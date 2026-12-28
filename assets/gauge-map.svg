@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="1090" viewBox="0 0 620 1090" role="img" aria-label="Map of Sri Lanka with rainfall gauge locations">
 <rect width="100%" height="100%" fill="#eaf2f9"/>
-<text x="28" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#2c3e50">Sri Lanka rainfall gauges (492)</text>
+<text x="28" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#2c3e50">Sri Lanka rainfall gauges (501)</text>
 <g fill="#dde6ee" stroke="#7f95a8" stroke-width="1.1" stroke-linejoin="round">
 <path d="M 96.0 93.8 L 79.7 96.6 L 66.9 79.2 L 63.9 71.7 L 67.2 66.6 L 70.8 63.9 L 75.0 64.8 L 81.1 81.1 L 96.0 93.8 Z"/>
 <path d="M 71.4 246.0 L 78.9 265.9 L 57.5 252.3 L 43.3 241.0 L 38.4 231.9 L 67.6 242.1 L 71.4 246.0 Z"/>
@@ -60,6 +60,11 @@
 <circle cx="210.0" cy="812.9" r="2.6"><title>KG075 — Poddenikanda (Kegalle)</title></circle>
 <circle cx="184.9" cy="760.9" r="2.6"><title>KG076 — Poonahela (Kegalle)</title></circle>
 <circle cx="155.9" cy="764.7" r="2.6"><title>KG077 — Waharaka (Kegalle)</title></circle>
+<circle cx="187.6" cy="784.2" r="2.6"><title>KG227 — Hakbellawaka (Kegalle)</title></circle>
+<circle cx="195.7" cy="775.5" r="2.6"><title>KG228 — Polpitiya (Kegalle)</title></circle>
+<circle cx="215.3" cy="765.8" r="2.6"><title>KG229 — Seeforth (Kegalle)</title></circle>
+<circle cx="197.0" cy="760.7" r="2.6"><title>KG230 — Kendawa (Kegalle)</title></circle>
+<circle cx="197.0" cy="727.1" r="2.6"><title>KG238 — Hettimulla (Kegalle)</title></circle>
 <circle cx="262.4" cy="686.8" r="2.6"><title>KN035 — Akuruna (Kandy)</title></circle>
 <circle cx="344.4" cy="693.0" r="2.6"><title>KN048 — Gurulupotha (Kandy)</title></circle>
 <circle cx="252.2" cy="696.7" r="2.6"><title>KN049 — Aladeniya (Kandy)</title></circle>
@@ -93,6 +98,7 @@
 <circle cx="180.7" cy="942.6" r="2.6"><title>KT047 — Yattapatha (Kalutara)</title></circle>
 <circle cx="140.9" cy="902.1" r="2.6"><title>KT095 — Udawela (Kalutara)</title></circle>
 <circle cx="161.6" cy="943.7" r="2.6"><title>KT182 — Gorakaduwa (Kalutara)</title></circle>
+<circle cx="153.7" cy="907.0" r="2.6"><title>KT184 — Bellana (Kalutara)</title></circle>
 <circle cx="163.2" cy="903.6" r="2.6"><title>KT185 — Maragahadeniya (Kalutara)</title></circle>
 <circle cx="131.9" cy="902.5" r="2.6"><title>KT186 — Iddagoda (Kalutara)</title></circle>
 <circle cx="155.9" cy="885.2" r="2.6"><title>KT187 — Ihala Welgama (Kalutara)</title></circle>
@@ -390,6 +396,9 @@
 <circle cx="310.5" cy="887.5" r="2.6"><title>RT148 — Rajawaka (Ratnapura)</title></circle>
 <circle cx="207.8" cy="877.6" r="2.6"><title>RT149 — Rabukkanda (Ratnapura)</title></circle>
 <circle cx="265.5" cy="869.0" r="2.6"><title>RT150 — Samanalawatta (Ratnapura)</title></circle>
+<circle cx="161.0" cy="820.4" r="2.6"><title>RT302 — Napalawa (Ratnapura)</title></circle>
+<circle cx="167.9" cy="816.5" r="2.6"><title>RT303 — Thoranakada (Ratnapura)</title></circle>
+<circle cx="163.0" cy="809.0" r="2.6"><title>RT304 — Getaheththa (Ratnapura)</title></circle>
 <circle cx="386.6" cy="804.1" r="2.6"><title>S01 — Beddagama Springvale (Badulla)</title></circle>
 <circle cx="405.8" cy="785.7" r="2.6"><title>S02 — Garandiella, Passara (Badulla)</title></circle>
 <circle cx="321.3" cy="806.3" r="2.6"><title>S03 — Boragass, Silmiyapura (Badulla)</title></circle>
