@@ -1,6 +1,6 @@
 # Rainfall gauge directory
 
-508 gauges. Static details only; live readings are in the per-gauge files under `data/`.
+507 gauges. Static details only; live readings are in the per-gauge files under `data/`.
 
 ## Gauges by district
 
@@ -12,9 +12,9 @@
 | Gampaha | 4 |
 | Hambantota | 6 |
 | Kalutara | 32 |
-| Kandy | 74 |
+| Kandy | 72 |
 | Kegalle | 51 |
-| Kurunegala | 22 |
+| Kurunegala | 23 |
 | Matale | 29 |
 | Matara | 26 |
 | Moneragala | 7 |
@@ -207,14 +207,12 @@
 | R21 | M. Mahanuwara | Kandy | Medadumbara | Udathenna | 7.2865 | 80.8145 | [R21_M._Mahanuwara.csv](data/R21_M._Mahanuwara.csv) |
 | M19 | Madugalla | Kandy | Udadumbara | Madugalla North | 7.2639 | 80.8858 | [M19_Madugalla.csv](data/M19_Madugalla.csv) |
 | T66 | Makuldeniya | Kandy | Medadumbara | Amupitiya | 7.3317 | 80.7747 | [T66_Makuldeniya.csv](data/T66_Makuldeniya.csv) |
-| KN206 | Malgammana | Kandy | Yatinuwara | Malgammana | 7.280725 | 80.33902 | [KN206_Malammana.csv](data/KN206_Malammana.csv) |
 | L47 | Marassana | Kandy | Pathahewaheta | Meeruppa | 7.2161 | 80.7419 | [L47_Marassana.csv](data/L47_Marassana.csv) |
 | S07 | Maweekumbura | Kandy | Udunuwara | Maveekumbura South | 7.193092 | 80.537735 | [S07_Maweekumbura.csv](data/S07_Maweekumbura.csv) |
 | S28 | Medawala | Kandy | Harispattuwa | Medawala | 7.3577 | 80.5663 | [S28_Medawala.csv](data/S28_Medawala.csv) |
 | M01 | Menikdiwela | Kandy | Yatinuwara | Pottepitiya | 7.2875 | 80.4959 | [M01_Menikdiwela.csv](data/M01_Menikdiwela.csv) |
 | T64 | Minipe | Kandy | Minipe | Minipe | 7.2318 | 80.9991 | [T64_Minipe.csv](data/T64_Minipe.csv) |
 | L77 | Morahena | Kandy | Doluwa | Thumpelawaka | 7.1604 | 80.6698 | [L77_Morahena.csv](data/L77_Morahena.csv) |
-| KN209 | Morayaya | Kandy | Minipe | Morayaya | 7.307648 | 80.97726 | [KN209_Morayaya.csv](data/KN209_Morayaya.csv) |
 | M02 | Muruthalawa | Kandy | Yatinuwara | Dehigama East | 7.2995 | 80.5681 | [M02_Muruthalawa.csv](data/M02_Muruthalawa.csv) |
 | T10 | Nawalapitiya | Kandy | Pasbage Korale | Nawalapitiya South | 7.0537 | 80.5271 | [T10_Nawalapitiya.csv](data/T10_Nawalapitiya.csv) |
 | M20 | Nillambe | Kandy | Doluwa | Nillamba | 7.1913 | 80.6361 | [M20_Nillambe.csv](data/M20_Nillambe.csv) |
@@ -302,6 +300,7 @@
 | M29 | Delvita | Kurunegala | Rideegama | Delvita | 7.5042 | 80.5459 | [M29_Delvita.csv](data/M29_Delvita.csv) |
 | KU086 | Gokarella | Kurunegala | Ibbagamuwa | Ihala Gokarella | 7.597 | 80.4747 | [KU086_Gokarella.csv](data/KU086_Gokarella.csv) |
 | KU080 | Ikiriwatta | Kurunegala | Rideegama | Ikiriwatta | 7.428375 | 80.529146 | [KU080_Ikiriwatta.csv](data/KU080_Ikiriwatta.csv) |
+| KU248 | Kossinna | Kurunegala | Mawathagama | Kossinna | 7.373119 | 80.446049 | [KU248_Kossinna.csv](data/KU248_Kossinna.csv) |
 | KU081 | Kumbukgete | Kurunegala | Ganewatta | Santhanagama | 7.672961 | 80.418984 | [KU081_Kumbukgete.csv](data/KU081_Kumbukgete.csv) |
 | L40 | Lihinivehera | Kurunegala | Rideegama | Nuwarayaya | 7.5559 | 80.5124 | [L40_Lihinivehera.csv](data/L40_Lihinivehera.csv) |
 | M30 | Maduragoda | Kurunegala | Rideegama | Kotahena | 7.5906 | 80.5533 | [M30_Maduragoda.csv](data/M30_Maduragoda.csv) |
