@@ -1,0 +1,5 @@
+date_time_local,fetched_at_utc,curr_mm,1h_mm,24h_mm,48h_mm,72h_mm,diff_mm,rain_15m_mm,rain_1h_mm,r_status,c_status,s_status,s_status_error,live_status_label,lat,lng
+2026-12-29 20:45:00,2026-12-29 15:32:00,8.60,,8.60,8.60,,0.40,,,2,True,True,False,Normal,7.2423,80.4669
+2026-12-29 21:00:00,2026-12-29 15:37:00,9.20,,9.20,9.20,,0.60,0.60,,2,True,True,False,Normal,7.2423,80.4669
+2026-12-29 21:15:00,2026-12-29 15:52:00,9.40,,9.40,9.40,,0.20,0.20,,2,True,True,False,Normal,7.2423,80.4669
+2026-12-29 21:30:00,2026-12-29 16:07:00,9.40,,9.40,9.40,,0.00,0.00,,1,True,True,False,Normal,7.2423,80.4669

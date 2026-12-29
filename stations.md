@@ -1,6 +1,6 @@
 # Rainfall gauge directory
 
-503 gauges. Static details only; live readings are in the per-gauge files under `data/`.
+508 gauges. Static details only; live readings are in the per-gauge files under `data/`.
 
 ## Gauges by district
 
@@ -12,9 +12,9 @@
 | Gampaha | 4 |
 | Hambantota | 6 |
 | Kalutara | 32 |
-| Kandy | 71 |
-| Kegalle | 50 |
-| Kurunegala | 21 |
+| Kandy | 74 |
+| Kegalle | 51 |
+| Kurunegala | 22 |
 | Matale | 29 |
 | Matara | 26 |
 | Moneragala | 7 |
@@ -176,6 +176,7 @@
 | KN055 | Bambarabedda | Kandy | Udadumbara | Bamgarabedda East | 7.252556 | 80.848722 | [KN055_Bambarabedda.csv](data/KN055_Bambarabedda.csv) |
 | KN062 | Beddegama | Kandy | Panvila | Beddegama | 7.381333 | 80.752667 | [KN062_Beddegama.csv](data/KN062_Beddegama.csv) |
 | KN051 | Belwood | Kandy | Delthota | Perawatta West | 7.2185 | 80.666917 | [KN051_Belwood.csv](data/KN051_Belwood.csv) |
+| KN219 | Bokkawala | Kandy | Poojapitiya | Bokkawala | 7.393121 | 80.553168 | [KN219_Bokkawala.csv](data/KN219_Bokkawala.csv) |
 | L49 | Daskara | Kandy | Udunuwara | Hathnagoda | 7.2076 | 80.5778 | [L49_Daskara.csv](data/L49_Daskara.csv) |
 | KN052 | Deegala | Kandy | Akurana | Deegala | 7.382579 | 80.636441 | [KN052_Deegala.csv](data/KN052_Deegala.csv) |
 | KN053 | Degaldoruwa | Kandy | Kundasale | Sirimalwatte Pallegama | 7.304611 | 80.664333 | [KN053_Degaldoruwa.csv](data/KN053_Degaldoruwa.csv) |
@@ -206,13 +207,14 @@
 | R21 | M. Mahanuwara | Kandy | Medadumbara | Udathenna | 7.2865 | 80.8145 | [R21_M._Mahanuwara.csv](data/R21_M._Mahanuwara.csv) |
 | M19 | Madugalla | Kandy | Udadumbara | Madugalla North | 7.2639 | 80.8858 | [M19_Madugalla.csv](data/M19_Madugalla.csv) |
 | T66 | Makuldeniya | Kandy | Medadumbara | Amupitiya | 7.3317 | 80.7747 | [T66_Makuldeniya.csv](data/T66_Makuldeniya.csv) |
-| KN206 | Malammana | Kandy | Yatinuwara | Malgammana | 7.280725 | 80.33902 | [KN206_Malammana.csv](data/KN206_Malammana.csv) |
+| KN206 | Malgammana | Kandy | Yatinuwara | Malgammana | 7.280725 | 80.33902 | [KN206_Malammana.csv](data/KN206_Malammana.csv) |
 | L47 | Marassana | Kandy | Pathahewaheta | Meeruppa | 7.2161 | 80.7419 | [L47_Marassana.csv](data/L47_Marassana.csv) |
 | S07 | Maweekumbura | Kandy | Udunuwara | Maveekumbura South | 7.193092 | 80.537735 | [S07_Maweekumbura.csv](data/S07_Maweekumbura.csv) |
 | S28 | Medawala | Kandy | Harispattuwa | Medawala | 7.3577 | 80.5663 | [S28_Medawala.csv](data/S28_Medawala.csv) |
 | M01 | Menikdiwela | Kandy | Yatinuwara | Pottepitiya | 7.2875 | 80.4959 | [M01_Menikdiwela.csv](data/M01_Menikdiwela.csv) |
 | T64 | Minipe | Kandy | Minipe | Minipe | 7.2318 | 80.9991 | [T64_Minipe.csv](data/T64_Minipe.csv) |
 | L77 | Morahena | Kandy | Doluwa | Thumpelawaka | 7.1604 | 80.6698 | [L77_Morahena.csv](data/L77_Morahena.csv) |
+| KN209 | Morayaya | Kandy | Minipe | Morayaya | 7.307648 | 80.97726 | [KN209_Morayaya.csv](data/KN209_Morayaya.csv) |
 | M02 | Muruthalawa | Kandy | Yatinuwara | Dehigama East | 7.2995 | 80.5681 | [M02_Muruthalawa.csv](data/M02_Muruthalawa.csv) |
 | T10 | Nawalapitiya | Kandy | Pasbage Korale | Nawalapitiya South | 7.0537 | 80.5271 | [T10_Nawalapitiya.csv](data/T10_Nawalapitiya.csv) |
 | M20 | Nillambe | Kandy | Doluwa | Nillamba | 7.1913 | 80.6361 | [M20_Nillambe.csv](data/M20_Nillambe.csv) |
@@ -239,6 +241,7 @@
 | L50 | Uduwa | Kandy | Thumpane | Uduwa | 7.3609 | 80.486 | [L50_Uduwa.csv](data/L50_Uduwa.csv) |
 | M21 | Ulapane | Kandy | Ganga Ihala Korale | Ulapane North | 7.1102 | 80.5651 | [M21_Ulapane.csv](data/M21_Ulapane.csv) |
 | KN066 | Unuwinna | Kandy | Pathahewaheta | Unuvinna West | 7.19725 | 80.760361 | [KN066_Unuwinna.csv](data/KN066_Unuwinna.csv) |
+| KN198 | Walagedara | Kandy | Udunuwara | Walagedara South | 7.23152 | 80.540161 | [KN198_Welagedara.csv](data/KN198_Welagedara.csv) |
 | T07 | Wattegama | Kandy | Pathadumbara | Wattegama North | 7.3485 | 80.6839 | [T07_Wattegama.csv](data/T07_Wattegama.csv) |
 | T69 | Weliwita | Kandy | Hatharaliyadda | Welivita Ihalagama North | 7.3266 | 80.5021 | [T69_Weliwita.csv](data/T69_Weliwita.csv) |
 | T61 | Westhall | Kandy | Pasbage Korale | Westhole | 6.9871 | 80.5691 | [T61_Westhall.csv](data/T61_Westhall.csv) |
@@ -265,6 +268,7 @@
 | KG072 | Hathgampala | Kegalle | Aranayaka | Hathgampola | 7.175135 | 80.432909 | [KG072_Hathgampala.csv](data/KG072_Hathgampala.csv) |
 | L83 | Hemmathagama | Kegalle | Mawanella | Ginihappitiya East | 7.1732 | 80.5001 | [L83_Hemmathagama.csv](data/L83_Hemmathagama.csv) |
 | KG238 | Hettimulla | Kegalle | Kegalle | Makoora | 7.2181 | 80.3577 | [KG238_Hettimulla.csv](data/KG238_Hettimulla.csv) |
+| KG239 | Hingula | Kegalle | Mawanella | Hingula | 7.2423 | 80.4669 | [KG239_Hingula.csv](data/KG239_Hingula.csv) |
 | KG073 | Hiriwadunna | Kegalle | Rambukkana | Yodagama | 7.291026 | 80.386344 | [KG073_Hiriwadunna.csv](data/KG073_Hiriwadunna.csv) |
 | L37 | Imbulpitiya | Kegalle | Dehiovita | Imbulpitiya | 6.8655 | 80.3391 | [L37_Imbulpitiya.csv](data/L37_Imbulpitiya.csv) |
 | T74 | Kadigamuwa | Kegalle | Rambukkana | Kadigamuwa | 7.3161 | 80.4315 | [T74_Kadigamuwa.csv](data/T74_Kadigamuwa.csv) |
@@ -311,6 +315,7 @@
 | L88 | Polgahawela | Kurunegala | Polgahawela | Ganegoda South | 7.3369 | 80.3025 | [L88_Polgahawela.csv](data/L88_Polgahawela.csv) |
 | R34 | Ridigama | Kurunegala | Rideegama | Ranthtikanda | 7.48 | 80.4991 | [R34_Ridigama.csv](data/R34_Ridigama.csv) |
 | T80 | Udakendawala | Kurunegala | Ibbagamuwa | Ragedara | 7.6375 | 80.5316 | [T80_Udakendawala.csv](data/T80_Udakendawala.csv) |
+| KU250 | Udakottamulla | Kurunegala | Mawathagama | Udakottamulla | 7.399332 | 80.508699 | [KU250_Udakottamulla.csv](data/KU250_Udakottamulla.csv) |
 | R35 | Walpolakanda | Kurunegala | Mallawapitiya | Walpolakanda South | 7.4364 | 80.4036 | [R35_Walpolakanda.csv](data/R35_Walpolakanda.csv) |
 | M06 | Weuda | Kurunegala | Mawathagama | Bandaragala | 7.4123 | 80.4828 | [M06_Weuda.csv](data/M06_Weuda.csv) |
 | R24 | Alkaduwa | Matale | Ukuwela | Elkaduwa | 7.4182 | 80.6822 | [R24_Alkaduwa.csv](data/R24_Alkaduwa.csv) |
