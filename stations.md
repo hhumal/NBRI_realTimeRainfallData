@@ -1,6 +1,6 @@
 # Rainfall gauge directory
 
-502 gauges. Static details only; live readings are in the per-gauge files under `data/`.
+503 gauges. Static details only; live readings are in the per-gauge files under `data/`.
 
 ## Gauges by district
 
@@ -12,7 +12,7 @@
 | Gampaha | 4 |
 | Hambantota | 6 |
 | Kalutara | 32 |
-| Kandy | 70 |
+| Kandy | 71 |
 | Kegalle | 50 |
 | Kurunegala | 21 |
 | Matale | 29 |
@@ -206,6 +206,7 @@
 | R21 | M. Mahanuwara | Kandy | Medadumbara | Udathenna | 7.2865 | 80.8145 | [R21_M._Mahanuwara.csv](data/R21_M._Mahanuwara.csv) |
 | M19 | Madugalla | Kandy | Udadumbara | Madugalla North | 7.2639 | 80.8858 | [M19_Madugalla.csv](data/M19_Madugalla.csv) |
 | T66 | Makuldeniya | Kandy | Medadumbara | Amupitiya | 7.3317 | 80.7747 | [T66_Makuldeniya.csv](data/T66_Makuldeniya.csv) |
+| KN206 | Malammana | Kandy | Yatinuwara | Malgammana | 7.280725 | 80.33902 | [KN206_Malammana.csv](data/KN206_Malammana.csv) |
 | L47 | Marassana | Kandy | Pathahewaheta | Meeruppa | 7.2161 | 80.7419 | [L47_Marassana.csv](data/L47_Marassana.csv) |
 | S07 | Maweekumbura | Kandy | Udunuwara | Maveekumbura South | 7.193092 | 80.537735 | [S07_Maweekumbura.csv](data/S07_Maweekumbura.csv) |
 | S28 | Medawala | Kandy | Harispattuwa | Medawala | 7.3577 | 80.5663 | [S28_Medawala.csv](data/S28_Medawala.csv) |
